@@ -30,8 +30,8 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16 (`6337b71`); cross-check confirmed all four |
 | 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Done Nov 16 |
 | 8a | Batch 3 open items (same method as 7a) | Done Nov 16 |
-| 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | Next |
-| 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | After 8a |
+| 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | Done Nov 16 |
+| 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | Next |
 | 10 | Drafts: primary elections guide, open and closed primaries guide (EN, then ES) | Mar to Jun 2027 per plan |
 
 Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labels, `build/election.json` for the next cycle).
@@ -85,7 +85,17 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 - Feeds: the open and closed primaries guide; Utah and West Virginia show "each party decides" rows that change by cycle,
   so the guide needs a checked date per row.
 
+### November 16: Pass 8b, Live Page Accuracy Check
+
+- Runoff guide (`build/guides/runoff-elections.json`), EN and ES:
+  - Louisiana: closed party primary offices now include U.S. House "(except in 2026)"; the note says Act 7's open
+    primary was for 2026 only and House returns to closed party primaries from 2028 (Act 7 digest read).
+  - Mississippi: the no-crossover runoff rule now rests on §23-15-575 (current text, amended 2017), not AG opinions.
+  - `updated` set to 2026-11-16; `guide_check.py` passes. Not pushed; the next daily build or push publishes it.
+- State pages: no primary type or party-rule facts on them (searched all 51 state-facts files), so nothing stale there.
+- Other runoff rows (GA, OK, SC, TX) match the batch 2 and 3 reads.
+
 ## Resume Here
 
-Pass 8b: accuracy check of live pages (runoff guide EN and ES, and any primary, party or deadline facts on the state pages)
-against current official sources; Perplexity cross-check. Then pass 9 (merge all 51 rows).
+Pass 9: merge the three batch files into one 51-row file, recount types, apply the Nov 14 labeling rule across batches,
+settle AK (Ballot Measure 2 certification) and DC (Initiative 83), and list every row's open questions in one place.

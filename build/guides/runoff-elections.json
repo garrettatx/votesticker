@@ -4,12 +4,12 @@
  "dates": {
   "en": {
    "published": "2026-11-10",
-   "updated": null,
+   "updated": "2026-11-16",
    "reviewed": "2026-11-10"
   },
   "es": {
    "published": "2026-11-10",
-   "updated": null,
+   "updated": "2026-11-16",
    "reviewed": "2026-11-10"
   }
  },
@@ -658,10 +658,10 @@
   {
    "abbr": "LA",
    "cat": "G",
-   "checked": "2026-11-09",
+   "checked": "2026-11-16",
    "offices": {
-    "en": "Closed party primaries for U.S. Senate, the state Supreme Court, the Board of Elementary and Secondary Education and the Public Service Commission. Most other offices use Louisiana's open primary, with every candidate on one ballot",
-    "es": "Primarias cerradas de partido para el Senado federal, la Corte Suprema estatal, la Junta de Educación Primaria y Secundaria y la Comisión de Servicios Públicos. Casi todos los demás cargos usan la primaria abierta de Louisiana, con todos los candidatos en una sola boleta"
+    "en": "Closed party primaries for U.S. Senate, U.S. House (except in 2026), the state Supreme Court, the Board of Elementary and Secondary Education and the Public Service Commission. Most other offices use Louisiana's open primary, with every candidate on one ballot",
+    "es": "Primarias cerradas de partido para el Senado federal, la Cámara de Representantes federal (salvo en 2026), la Corte Suprema estatal, la Junta de Educación Primaria y Secundaria y la Comisión de Servicios Públicos. Casi todos los demás cargos usan la primaria abierta de Louisiana, con todos los candidatos en una sola boleta"
    },
    "threshold": {
     "value": 50,
@@ -686,8 +686,8 @@
     "es": "En la práctica, sí: en la primaria abierta, quien saca mayoría gana; si nadie la saca, los dos primeros compiten en una elección general seis sábados después"
    },
    "extra": {
-    "en": "For fall 2026, U.S. House races used the open primary instead, under Act 7 of 2026, according to the Secretary of State.",
-    "es": "En el otoño de 2026, las elecciones para la Cámara de Representantes federal usaron la primaria abierta, según la Ley 7 de 2026 y la Secretaría de Estado."
+    "en": "For 2026 only, U.S. House races used the open primary instead, under Act 7 of 2026. From 2028 they go back to closed party primaries unless the law changes again.",
+    "es": "Solo en 2026, las elecciones para la Cámara de Representantes federal usaron la primaria abierta, según la Ley 7 de 2026. A partir de 2028 vuelven a las primarias cerradas de partido, salvo que la ley cambie otra vez."
    },
    "who": {
     "cross": {
@@ -730,13 +730,17 @@
     {
      "title": "Louisiana Secretary of State, 2026 Elections Calendar",
      "url": "https://www.sos.la.gov/media/p31j4zkc/elections-calendar-2026.pdf"
+    },
+    {
+     "title": "Louisiana Legislature, Act 7 (HB 842) of the 2026 Regular Session, digest",
+     "url": "https://www.legis.la.gov/LEGIS/ViewDocument.aspx?d=1486764"
     }
    ]
   },
   {
    "abbr": "MS",
    "cat": "G",
-   "checked": "2026-11-10",
+   "checked": "2026-11-16",
    "offices": {
     "en": "Party primaries; in November, the eight statewide offices such as Governor",
     "es": "Primarias de partido; en noviembre, los ocho cargos estatales como el de gobernador"
@@ -766,8 +770,8 @@
    "who": {
     "cross": {
      "v": "no",
-     "en": "Per Attorney General opinions cited by the Secretary of State",
-     "es": "Según opiniones del Procurador General citadas por la Secretaría de Estado"
+     "en": "State law bars voting in one party's runoff after voting in another party's first primary",
+     "es": "La ley estatal prohíbe votar en la segunda vuelta de un partido si votaste en la primera primaria de otro"
     },
     "skip": {
      "v": "yes",
@@ -805,6 +809,10 @@
     {
      "title": "Mississippi Secretary of State, 2026 Elections Calendar",
      "url": "https://www.sos.ms.gov/content/documents/elections/2026%20Elections%20Calendar.pdf"
+    },
+    {
+     "title": "Mississippi Secretary of State, Election Code compilation (§23-15-575)",
+     "url": "https://www.sos.ms.gov/sites/default/files/elections/MSCODE_Elections.pdf"
     }
    ]
   },
