@@ -5,12 +5,17 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 
 ## Method (Every Research Pass)
 
-1. **Leads:** one prompt to Perplexity (project "VoteSticker.org Research", Search mode) or ChatGPT, run in Chrome through the
-   Claude in Chrome extension. The answer gives leads only and is never a source.
+1. **Leads:** the same prompt to Perplexity (project "VoteSticker.org Research", Search mode), ChatGPT (project "Votesticker",
+   GPT-5.6 Sol; ask for citations only, since it refuses state voting-rule questions) and Gemini, run in Chrome through
+   Claude in Chrome. Use whichever answers best and keep testing the others. Where all three come up empty, run my own web
+   search. Answers give leads only and are never a source.
 2. **Sources:** every row is read on official pages: the statute on the legislature's site (or the state's official code), plus
    the election office's plain-language page where there is one. Use Chrome where WebFetch is blocked. No Firecrawl.
-3. **Errors:** list where the Perplexity answer, NCSL or the EAC disagree with what the official pages say.
-4. **Spanish:** follow `docs/spanish-style.md`. Polling place is "lugar de votación", never "casilla" (decided Oct 31).
+3. **Cross-check:** send the official findings back to Perplexity and ChatGPT (in their projects) to verify them and find
+   other official sources or data; read anything new they turn up.
+4. **Page link:** every pass ends by naming the page it feeds (new guide or live page to fix) and anything stale found there.
+5. **Errors:** list where the Perplexity answer, NCSL or the EAC disagree with what the official pages say.
+6. **Spanish:** follow `docs/spanish-style.md`. Polling place is "lugar de votación", never "casilla" (decided Oct 31).
 
 ## Passes
 
@@ -20,9 +25,13 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 2 to 4 | Runoff guide: state research, draft, three fact checks, visuals spec | Done Nov 9 to 10 |
 | 5 | Runoff guide live in English and Spanish; share cards | Done Nov 10 (`8955355`, `c977022`) |
 | 6 | Primaries research batch 1: AL to KS plus DC (17 rows) | Done Nov 14 (`eb0f6f3`) |
-| 7 | Primaries research batch 2: KY to ND (18 rows) | Done Nov 16 |
-| 8 | Primaries research batch 3: OH to WY (16 rows) | Next |
-| 9 | Merge all 51 rows, recount types, settle AK (Ballot Measure 2) and DC (Initiative 83) | After 8 |
+| 7 | Primaries research batch 2: KY to ND (18 rows) | Done Nov 16 (`a407feb`) |
+| 7a | Batch 2 open items: MA deadline, MS, MD, LA Act 7, 8 presidential rules, day counts | Done Nov 16 (`776fe00`) |
+| 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16; Perplexity cross-check pending |
+| 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Next |
+| 8a | Batch 3 open items (same method as 7a) | After 8 |
+| 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | After 8a |
+| 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | After 8a |
 | 10 | Drafts: primary elections guide, open and closed primaries guide (EN, then ES) | Mar to Jun 2027 per plan |
 
 Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labels, `build/election.json` for the next cycle).
@@ -49,7 +58,20 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
   §23-15-575 is now a crossover ban, not an intent rule; Louisiana's U.S. House exception is for 2026 only.
 - Gemini (regular chat) had no live search again. Next time, test Deep Research with Google Search checked under Sources.
 
+### November 16: Pass 7b, Last Batch 2 Presidential Rules
+
+- Read on official pages: LA R.S. 18:1280.21 (last Saturday in March every four years, own party only; 2026 HB 906 stalled
+  at Senate final passage), MA c.53 §28 (first Tuesday in March), NE 32-401 (presidential vote in the May primary;
+  nonpartisan voters only if a party opens), NJ (June primary in presidential years, per the Division's 2024 timeline).
+  All 18 batch 2 rows now have a presidential rule.
+- Cross-check: ChatGPT declined twice ("can't verify U.S. primary voting dates or voter eligibility rules") and gave only
+  portal links; don't rely on it for voting rules. Perplexity's check ran in Computer mode (the composer had switched from
+  Search); read its answer at the start of pass 8.
+- Feeds: the open and closed primaries guide (`/voting/open-and-closed-primaries/`), "presidential rules differ" rows.
+
 ## Resume Here
 
-Next: pass 8, batch 3 (OH to WY, 16 rows). Send the prompt to Perplexity first, and to ChatGPT and Gemini for comparison.
-Before the merge (pass 9): presidential rules for LA, MA, NE and NJ, and the open questions left in each batch 2 row.
+1. Read the Perplexity cross-check: https://www.perplexity.ai/session/dff5d4e4-fb6e-4330-8853-46876e34cba9 . Fix any
+   batch 2 row it disproves (after reading the official source it cites).
+2. Pass 8: batch 3 (OH to WY, 16 rows). Perplexity in Search mode (check the toggle), Gemini Deep Research test,
+   ChatGPT citations-only for comparison; own web search for gaps.
