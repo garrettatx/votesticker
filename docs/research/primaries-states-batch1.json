@@ -109,7 +109,7 @@
     "unaffiliated": {
       "v": "yes",
       "en": "You state which party primary you want at the polls; no advance party membership is required.",
-      "es": "En la casilla dices en qué primaria quieres votar; no hace falta afiliarte antes."
+      "es": "En el lugar de votación dices en qué primaria quieres votar; no hace falta afiliarte antes."
     },
     "change": {
       "v": "yes", "deadline_days": null,
@@ -497,19 +497,19 @@
     "abbr": "IA", "type": "open_record", "checked": "2026-11-14",
     "rule": {
       "en": "You vote only your registered party's ballot, but any registered voter can join or switch parties at the polls on primary day, and the change goes on your record.",
-      "es": "Votas solo la boleta del partido con el que estás registrado, pero cualquier votante registrado puede afiliarse o cambiar de partido en la casilla el día de la primaria, y el cambio queda en tu registro."
+      "es": "Votas solo la boleta del partido con el que estás registrado, pero cualquier votante registrado puede afiliarse o cambiar de partido en el lugar de votación el día de la primaria, y el cambio queda en tu registro."
     },
     "quote": "Any registered voter may change or declare a party affiliation at the polls on election day and shall be entitled to vote at any primary election.",
     "cite": "Iowa Code 43.42(1)",
     "unaffiliated": {
       "v": "yes",
       "en": "Declare a party at the polls; it is entered on your registration and stays until you change it.",
-      "es": "Declara un partido en la casilla; queda en tu registro hasta que lo cambies."
+      "es": "Declara un partido en el lugar de votación; queda en tu registro hasta que lo cambies."
     },
     "change": {
       "v": "yes", "deadline_days": 0,
       "en": "Change before registration closes, or at the polls on primary day.",
-      "es": "Cambia antes del cierre del registro o en la casilla el día de la primaria."
+      "es": "Cambia antes del cierre del registro o en el lugar de votación el día de la primaria."
     },
     "by_party": null,
     "presidential": {
@@ -531,14 +531,14 @@
     "abbr": "KS", "type": "partial", "checked": "2026-11-14",
     "rule": {
       "en": "Party members vote in their own party's primary, and unaffiliated voters can join a party at the polls on primary day to vote its ballot.",
-      "es": "Los miembros de un partido votan en la primaria de su partido, y los votantes no afiliados pueden afiliarse en la casilla el día de la primaria para votar esa boleta."
+      "es": "Los miembros de un partido votan en la primaria de su partido, y los votantes no afiliados pueden afiliarse en el lugar de votación el día de la primaria para votar esa boleta."
     },
     "quote": "Such declaration cannot be filed during the time from the candidate filing deadline",
     "cite": "K.S.A. 25-3301, 25-3304(b)",
     "unaffiliated": {
       "v": "yes",
       "en": "Under current party rules, by signing a party affiliation form at the polls; the affiliation stays after the primary.",
-      "es": "Con las reglas actuales de los partidos, firmando un formulario de afiliación en la casilla; la afiliación sigue después de la primaria."
+      "es": "Con las reglas actuales de los partidos, firmando un formulario de afiliación en el lugar de votación; la afiliación sigue después de la primaria."
     },
     "change": {
       "v": "yes", "deadline_days": null,

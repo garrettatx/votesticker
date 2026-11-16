@@ -1,4 +1,4 @@
-# Research: Open and Closed Primaries (Batch 1 of 3)
+# Research: Open and Closed Primaries (Batches 1 and 2 of 3)
 
 Pass 6 of the evergreen-guides loop. Batch 1 covers 17 jurisdictions: Alabama through Kansas, with the District of Columbia.
 Batch 2 is Kentucky to North Dakota; batch 3 is the rest. The data file is `docs/research/primaries-states-batch1.json`.
@@ -230,3 +230,67 @@ The label follows what an unaffiliated voter can do **on primary day**, because 
 - The label is a summary. The row's plain rule says what each kind of voter can do, and that text is what readers act on.
 
 Applies to all three batches. Alaska and DC stay on hold until certification (Ballot Measure 2) and an official DCBOE or D.C. Code page (Initiative 83).
+
+# Batch 2: Kentucky to North Dakota (Nov 16, 2026)
+
+18 rows, data in `docs/research/primaries-states-batch2.json`. Pass 7 of the evergreen-guides loop (`docs/LOOP-evergreen-guides.md`).
+
+## Method
+
+Leads came from three AI tools, run in Chrome through Claude in Chrome with the same prompt (`primaries-batch2-prompt.md`):
+
+| Tool | Result |
+|---|---|
+| Perplexity, project "VoteSticker.org Research", Search mode | Best. Specific election-office pages for most states, and it caught Louisiana's 2026 U.S. House exception, New Hampshire's 2028 change, Nebraska's 2026 party choices and the Massachusetts 10-versus-20-day conflict. Said the project instructions "exclude ballot-measure content" and skipped Nevada's Question 3; check those instructions |
+| ChatGPT, project "Votesticker" (instructions added Nov 16), GPT-5.6 Sol, Medium | Declined the first prompt ("I can't provide current U.S. voting-procedure guidance state by state"). Answered a citations-only version: good statute pointers, and honest about the gaps it couldn't fill (Mississippi code URL, New Mexico bill) |
+| Gemini Pro (work account) | Said live search was unavailable and gave only a framework from memory. Not used |
+
+Every row was then read on official pages: statutes fetched with curl from the legislatures' sites, and election-office pages in curl or Chrome
+(Massachusetts, New York and New Hampshire blocked curl). No Firecrawl. NCSL and EAC were not opened in this batch either.
+
+## Summary Table
+
+Counts: partial 7 (ME, MA, NE, NH, NJ, NM, NC); open 6 (MI, MN, MS, MO, MT, ND); closed 4 (KY, MD, NV, NY); other 1 (LA).
+
+| State | Type | Unaffiliated voters | Party change deadline | Presidential differs? |
+|---|---|---|---|---|
+| Kentucky | closed | No | Dec. 31 of the prior year | Not read |
+| Louisiana | other | Yes in the new closed party primaries; must stay through runoff | Not read | Not read (lead: closed) |
+| Maine | partial | Yes, stay unenrolled | 15-day wait after withdrawing | No (same rule; March date) |
+| Maryland | closed | Only if a party opens (notice 6 months ahead) | When registration closes | Not read |
+| Massachusetts | partial | Yes, stay unenrolled | 10 days (SOS); statute text says 20 | Not read |
+| Michigan | open | Yes; no party registration | None | Yes: written party choice, kept on record |
+| Minnesota | open | Yes; no party registration | None | Yes: party recorded in voter history |
+| Mississippi | open | Yes; no party registration | None | Not read |
+| Missouri | open | Yes | None needed | Not read |
+| Montana | open | Yes | None (inference) | Not read |
+| Nebraska | partial | Yes for U.S. Senate and House; other races by party | Not read | Not read |
+| Nevada | closed | Must affiliate; can update after registration closes | 0 days (293.5832) | Same closed rule |
+| New Hampshire | partial | Yes; becomes a member, can return to undeclared at the polls | First Wednesday in June (first Friday in March from 2028) | Same for undeclared voters |
+| New Jersey | partial | Yes, declare through primary day; it sticks | 55 days | Not read |
+| New Mexico | partial | Yes since July 1, 2025 (declined-to-state voters) | 28 days | Not read |
+| New York | closed | No | Feb. 14 | Not read |
+| North Carolina | partial | Yes, one primary | Registration deadline | Same rule |
+| North Dakota | open | Yes | None | Not read |
+
+## Changes Found (2024 to 2026)
+
+1. **Louisiana:** closed party primaries from 2026 (Act 1, 2024 First Extraordinary Session), but U.S. House races ran in an open primary on Nov. 3, 2026 (SOS Types of Elections). Perplexity names Act 7 of the 2026 Regular Session; read it to see whether 2028 is covered.
+2. **New Mexico:** semi-open primaries from July 1, 2025 (2025 SB 16); the June 2, 2026 primary was the first.
+3. **Nebraska:** LB 1075 (2026) added 32-702.01 (party rule filed 60 days ahead) and amended 32-912 (operative July 18, 2026).
+4. **New Hampshire:** 2026 Laws ch. 44, eff. Jan. 1, 2028, moves the start of the switch freeze to the first Friday in March.
+5. **Maine:** semi-open since 2024 (PL 2021 c. 750); not new in this window.
+
+## Not Found or Conflicts
+
+1. **Massachusetts:** the Secretary says change party "at least 10 days before the primary"; c.53 §38 as displayed says the twentieth day. Find the law that changed it before publishing a number.
+2. **Mississippi:** the only official source read is a 2014 SOS presentation. Needs a current SOS page.
+3. **Maryland:** whether either party opened its 2026 primary under 8-202(c) is unknown.
+4. **Presidential rules not read** for KY, LA, MD, MA, MS, MO, MT, NE, NJ, NM, NY, ND. Batch 3 or a presidential-only pass should take these together.
+5. **Missing day counts:** LA, NE, NC and MD rest on "registration deadline" without a number read.
+
+## Errors and Gaps in the AI Answers
+
+1. **Perplexity:** claimed the project instructions exclude ballot measures, and skipped Nevada's Question 3 and other 2026 measures.
+2. **ChatGPT:** for Massachusetts, cited c.53 §38's 20-day window as the rule without seeing the Secretary's 10-day page. For Nevada it called the primary closed without the same-day affiliation update in 293.5832.
+3. **Gemini:** gave no sources.

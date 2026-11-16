@@ -1,0 +1,721 @@
+[
+ {
+  "abbr": "KY",
+  "type": "closed",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Only voters registered with a party can vote in its primary, and they must have been registered with that party since December 31 of the year before.",
+   "es": "Solo los votantes registrados con un partido pueden votar en su primaria, y deben estar registrados con ese partido desde el 31 de diciembre del año anterior."
+  },
+  "quote": "Have been a registered member of the party whose primary he or she seeks to vote on December 31 immediately preceding the primary",
+  "cite": "KRS 116.055 (as applied in the State Board of Elections 2026 Primary Election Officer Guide)",
+  "unaffiliated": {
+   "v": "no",
+   "en": "No. An unaffiliated voter has to register with a party by December 31 of the year before the primary.",
+   "es": "No. Un votante no afiliado debe registrarse con un partido a más tardar el 31 de diciembre del año anterior a la primaria."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "By December 31 of the year before the primary, and you must stay in that party through primary day.",
+   "es": "A más tardar el 31 de diciembre del año anterior a la primaria, y debes seguir en ese partido hasta el día de la primaria."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Kentucky State Board of Elections, 2026 Primary Election Officer Guide",
+    "url": "https://elect.ky.gov/Voters/Documents/2026%20Primary%20Election%20Officer%20Guide%20Final%20Version%20Color.pdf"
+   }
+  ],
+  "open_questions": [
+   "KRS 116.055 not read on the legislature's site; the rule is quoted from the State Board's 2026 officer guide.",
+   "New-voter exception (registered by the registration deadline, no party change after Dec. 31) was a Perplexity lead; not read.",
+   "Presidential rule not read."
+  ]
+ },
+ {
+  "abbr": "LA",
+  "type": "other",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Louisiana uses two systems. Starting in 2026, races for U.S. Senate and some state offices have closed party primaries, which voters with no party can also join. Most other races keep the open primary, where all candidates share one ballot. In 2026, U.S. House races also used the open primary, on November 3.",
+   "es": "Luisiana usa dos sistemas. Desde 2026, las contiendas para el Senado de EE. UU. y algunos cargos estatales tienen primarias cerradas de partido, en las que también pueden participar los votantes sin partido. La mayoría de las demás contiendas siguen con la primaria abierta, con todos los candidatos en una sola boleta. En 2026, las contiendas para la Cámara de Representantes de EE. UU. también usaron la primaria abierta, el 3 de noviembre."
+  },
+  "quote": "No Party voters who choose to participate in the Closed-Party Primary will be able to select a party's ballot at their polling place",
+  "cite": "2024 First Extraordinary Session Act 1; R.S. 18:410.1 and following (as described by the Secretary of State)",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "In the closed party primaries, a voter with no party picks one party's ballot at the polling place and must stay with that party through any runoff.",
+   "es": "En las primarias cerradas de partido, un votante sin partido elige la boleta de un partido en su lugar de votación y debe seguir con ese partido en cualquier segunda vuelta."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Members of one party can't vote in another party's closed primary. The switch deadline was not read on an official page in this pass.",
+   "es": "Los miembros de un partido no pueden votar en la primaria cerrada de otro partido. La fecha límite para cambiar no se leyó en una página oficial en esta revisión."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Louisiana Secretary of State, Closed Party Primary Elections",
+    "url": "https://www.sos.la.gov/elections-voting/closed-party-primary-elections"
+   },
+   {
+    "title": "Louisiana Secretary of State, Types of Elections",
+    "url": "https://www.sos.la.gov/elections-voting/types-of-elections"
+   }
+  ],
+  "open_questions": [
+   "Types of Elections page: 'In 2026, U.S. Representatives will run in an open primary election on November 3, 2026.' Perplexity names Act 7 of the 2026 Regular Session; act not read. Check whether the exception covers 2028.",
+   "R.S. 18:410.3 and the list of party primary offices not read on legis.la.gov.",
+   "Registration-change deadline (Perplexity: 30 days in person or by mail, 20 online) not read.",
+   "Presidential primary (R.S. 18:1280.21) not read; Perplexity says it stays closed to No Party voters."
+  ]
+ },
+ {
+  "abbr": "ME",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Unenrolled voters can vote in one party's primary without joining it.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes no inscritos en un partido pueden votar en la primaria de un partido sin afiliarse."
+  },
+  "quote": "A registered voter not enrolled in a political party may participate ... in a party's primary election without enrolling in that political party.",
+  "cite": "21-A M.R.S. §341, §145(3), §441",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes. Pick one party's ballot; you stay unenrolled. If you just left a party, you must wait 15 days.",
+   "es": "Sí. Eliges la boleta de un partido y sigues sin afiliación. Si acabas de salir de un partido, debes esperar 15 días."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "A voter who withdraws from a party can't vote in a primary for 15 days after filing.",
+   "es": "Un votante que se retira de un partido no puede votar en una primaria durante 15 días después de presentar su solicitud."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Same rule. The presidential primary is the first Tuesday after the first Monday in March, and unenrolled voters can take one party's ballot.",
+   "es": "La misma regla. La primaria presidencial es el primer martes después del primer lunes de marzo, y los votantes no afiliados pueden pedir la boleta de un partido."
+  },
+  "sources": [
+   {
+    "title": "Maine Revised Statutes 21-A §341",
+    "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec341.html"
+   },
+   {
+    "title": "Maine Revised Statutes 21-A §145",
+    "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec145.html"
+   },
+   {
+    "title": "Maine Revised Statutes 21-A §441",
+    "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec441.html"
+   }
+  ],
+  "open_questions": [
+   "Enrolling or switching deadline (§144; Perplexity: 15 days, plus a three-month wait after enrolling) not read.",
+   "Ranked-choice voting in primaries is outside this row."
+  ]
+ },
+ {
+  "abbr": "MD",
+  "type": "closed",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Only a party's registered voters can vote in its primary, unless the party tells the State Board it will let other voters in.",
+   "es": "Solo los votantes registrados con un partido pueden votar en su primaria, salvo que el partido avise a la Junta Estatal que dejará votar a otros."
+  },
+  "quote": "If a political party chooses to permit voters not affiliated with the party to vote in the party's primary election",
+  "cite": "Md. Election Law §8-202(c), §3-303",
+  "unaffiliated": {
+   "v": "no",
+   "en": "Not unless a party opens its primary; check the State Board for the current cycle.",
+   "es": "No, salvo que un partido abra su primaria; consulta a la Junta Estatal para el ciclo actual."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Party changes are not processed while registration is closed before an election.",
+   "es": "Los cambios de partido no se procesan mientras el registro está cerrado antes de una elección."
+  },
+  "by_party": {
+   "en": "A party can open its primary by notifying the State Board at least six months before the primary.",
+   "es": "Un partido puede abrir su primaria si avisa a la Junta Estatal al menos seis meses antes."
+  },
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Maryland Election Law §8-202",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/8-202.pdf"
+   },
+   {
+    "title": "Maryland Election Law §3-303",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-303.pdf"
+   }
+  ],
+  "open_questions": [
+   "Whether either major party filed an 8-202(c) notice for 2026 not read.",
+   "Registration close in days (Perplexity: 21 days, §3-302) not read.",
+   "Presidential rule not read."
+  ]
+ },
+ {
+  "abbr": "MA",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Unenrolled voters can choose any party's ballot at the polling place and stay unenrolled.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes no inscritos pueden elegir la boleta de cualquier partido en su lugar de votación y siguen sin inscripción."
+  },
+  "quote": "If the voter was unenrolled before selecting a party ballot, he shall continue to be unenrolled",
+  "cite": "M.G.L. c.53 §37, §38",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes. Choose a party ballot at check-in; it doesn't enroll you in the party.",
+   "es": "Sí. Eliges la boleta de un partido al registrarte en el lugar de votación; eso no te inscribe en el partido."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": 10,
+   "en": "The Secretary of the Commonwealth says at least 10 days before the primary.",
+   "es": "La Secretaría del Estado Libre Asociado indica al menos 10 días antes de la primaria."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Massachusetts Secretary of the Commonwealth, How to Vote in a Primary",
+    "url": "https://www.sec.state.ma.us/divisions/elections/voting-information/vote-primary.htm"
+   },
+   {
+    "title": "M.G.L. c.53 §37",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter53/Section37"
+   },
+   {
+    "title": "M.G.L. c.53 §38",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter53/Section38"
+   }
+  ],
+  "open_questions": [
+   "Conflict: the Secretary's page says 'at least 10 days before the primary'; c.53 §38 as displayed bars changes from 'the twentieth day prior to any primary.' Find the later law (likely the registration-deadline change) before publishing a number.",
+   "Presidential primary date and rule not read."
+  ]
+ },
+ {
+  "abbr": "MI",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Michigan has no party registration. In a state primary you vote in one party's column only, and your choice is private.",
+   "es": "Michigan no registra a los votantes por partido. En una primaria estatal votas solo en la columna de un partido, y tu elección es privada."
+  },
+  "quote": "Michigan voters do not register by party affiliation.",
+  "cite": "MCL 168.576; 168.615c",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Every voter can vote; there is no party to join.",
+   "es": "Todos los votantes pueden votar; no hay partido al cual afiliarse."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No party registration to change.",
+   "es": "No hay afiliación que cambiar."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Different. To vote in the presidential primary you choose a party ballot in writing, and the clerk keeps a record of your choice.",
+   "es": "Es distinta. Para votar en la primaria presidencial eliges por escrito la boleta de un partido, y el secretario municipal guarda un registro de tu elección."
+  },
+  "sources": [
+   {
+    "title": "Michigan Department of State, Elections and Voting FAQ",
+    "url": "https://www.michigan.gov/sos/faqs/elections-and-campaign-finance/elections-and-voting"
+   },
+   {
+    "title": "MCL 168.576",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-576"
+   },
+   {
+    "title": "MCL 168.615c",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-615c"
+   }
+  ],
+  "open_questions": [
+   "Presidential primary date (2023 PA 2, fourth Tuesday in February) was a ChatGPT lead; MCL 168.613a not read."
+  ]
+ },
+ {
+  "abbr": "MN",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Minnesota has no party registration. In a state primary you vote for one party's candidates only.",
+   "es": "Minnesota no registra a los votantes por partido. En una primaria estatal votas solo por los candidatos de un partido."
+  },
+  "quote": "Minnesota Election Law permits you to vote for the candidates of only one political party in a state partisan primary election.",
+  "cite": "Minn. Stat. 204D.08 subd. 4; 207A.12",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Every voter can vote; there is no party to join.",
+   "es": "Todos los votantes pueden votar; no hay partido al cual afiliarse."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No party registration to change.",
+   "es": "No hay afiliación que cambiar."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Different. You ask for one party's ballot, and that party is recorded in your voter history. The choice is private data under state law, with an exception for the parties.",
+   "es": "Es distinta. Pides la boleta de un partido, y ese partido queda en tu historial de votante. La elección es un dato privado según la ley estatal, con una excepción para los partidos."
+  },
+  "sources": [
+   {
+    "title": "Minnesota Statutes 204D.08",
+    "url": "https://www.revisor.mn.gov/statutes/cite/204D.08"
+   },
+   {
+    "title": "Minnesota Statutes 207A.12",
+    "url": "https://www.revisor.mn.gov/statutes/cite/207A.12"
+   }
+  ],
+  "open_questions": [
+   "207A.12 points to 201.091 subd. 4a for who sees the party choice; not read."
+  ]
+ },
+ {
+  "abbr": "MS",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Mississippi has no party registration. You choose one party's primary when you vote, and the law says you should intend to support that party's nominees.",
+   "es": "Misisipi no registra a los votantes por partido. Eliges la primaria de un partido al votar, y la ley dice que debes tener la intención de apoyar a los candidatos de ese partido."
+  },
+  "quote": "Mississippi voters do not register by party affiliation and do not declare a party affiliation at the time of registration.",
+  "cite": "Miss. Code §23-15-575 (as quoted by the Secretary of State)",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Every voter can vote in one party's primary.",
+   "es": "Todos los votantes pueden votar en la primaria de un partido."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No party registration to change.",
+   "es": "No hay afiliación que cambiar."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Mississippi Secretary of State, Mississippi's Party Primary System (Sept. 10, 2014)",
+    "url": "https://www.sos.ms.gov/content/documents/pol_res/Presentation%20Mississippi%20Party%20Primary%20System.pdf"
+   }
+  ],
+  "open_questions": [
+   "Only official source read is a 2014 Secretary of State presentation. Find a current SOS page before publishing.",
+   "Runoff lock (§97-13-35, per Perplexity) not read.",
+   "§23-15-575 is on a commercial code site only; not read there."
+  ]
+ },
+ {
+  "abbr": "MO",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Any voter can take any one party's primary ballot. Missouri doesn't require you to join a party when you register.",
+   "es": "Cualquier votante puede pedir la boleta de un partido en la primaria. Misuri no exige afiliarse a un partido al registrarse."
+  },
+  "quote": "In an open primary, voters may take a ballot for any party and vote for those candidates.",
+  "cite": "RSMo 115.397",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes. Ask for one party's ballot at the polls.",
+   "es": "Sí. Pide la boleta de un partido en tu lugar de votación."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No change needed to pick a different party's ballot. Missouri lets voters record a party on their registration (115.628), but that doesn't limit the primary ballot.",
+   "es": "No hace falta cambiar nada para elegir la boleta de otro partido. Misuri permite anotar un partido en el registro (115.628), pero eso no limita la boleta de la primaria."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Missouri Secretary of State, Voting Questions",
+    "url": "https://www.sos.mo.gov/elections/goVoteMissouri/votingquestions"
+   },
+   {
+    "title": "RSMo 115.397",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=115.397"
+   },
+   {
+    "title": "RSMo 115.628",
+    "url": "https://www.revisor.mo.gov/main/OneSection.aspx?section=115.628"
+   }
+  ],
+  "open_questions": [
+   "Presidential: whether Missouri still holds a state presidential primary or the parties choose delegates themselves not read."
+  ]
+ },
+ {
+  "abbr": "MT",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Every voter gets each party's ballot and votes on only one of them.",
+   "es": "Cada votante recibe la boleta de cada partido y vota solo en una de ellas."
+  },
+  "quote": "At a primary election, the elector shall cast votes on only one of the party ballots",
+  "cite": "MCA 13-10-301(2), 13-10-209",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Every voter can vote; no party registration was found in the sections read.",
+   "es": "Todos los votantes pueden votar; no se encontró registro por partido en las secciones leídas."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No party registration to change (inference from the ballot rules).",
+   "es": "No hay afiliación que cambiar (deducido de las reglas de la boleta)."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "MCA 13-10-301",
+    "url": "https://leg.mt.gov/bills/mca/title_0130/chapter_0100/part_0030/section_0010/0130-0100-0030-0010.html"
+   },
+   {
+    "title": "MCA 13-10-209",
+    "url": "https://leg.mt.gov/bills/mca/title_0130/chapter_0100/part_0020/section_0090/0130-0100-0020-0090.html"
+   }
+  ],
+  "open_questions": [
+   "The MCA pages read are the 2023 code; check for 2025 changes.",
+   "An SOS page saying Montana has no party registration not read.",
+   "Presidential (13-10-401, same day as the primary per Perplexity) not read."
+  ]
+ },
+ {
+  "abbr": "NE",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Nonpartisan voters can always ask for any party's U.S. Senate and U.S. House ballot, and each party decides whether to open its other races to them. Legislature races are nonpartisan.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes sin partido siempre pueden pedir la boleta de cualquier partido para el Senado y la Cámara de Representantes de EE. UU., y cada partido decide si les abre sus otras contiendas. Las contiendas para la Legislatura no son partidistas."
+  },
+  "quote": "may request a partisan ballot for either or both of such offices from any political party",
+  "cite": "Neb. Rev. Stat. 32-912 (operative July 18, 2026), 32-702.01",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes for U.S. Senate and House races. For other races, only if that party opened its primary. In 2026, the Democratic and Libertarian parties opened all their races.",
+   "es": "Sí para las contiendas al Senado y la Cámara de EE. UU. Para otras contiendas, solo si ese partido abrió su primaria. En 2026, los partidos Demócrata y Libertario abrieron todas sus contiendas."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Change your registration before the registration deadline; deadline not read in this pass.",
+   "es": "Cambia tu registro antes de la fecha límite de registro; la fecha no se leyó en esta revisión."
+  },
+  "by_party": {
+   "en": "A party that wants to let nonpartisan voters in files a letter and its rule with the Secretary of State at least 60 days before the primary.",
+   "es": "Un partido que quiere dejar votar a los votantes sin partido presenta una carta y su regla ante la Secretaría de Estado al menos 60 días antes de la primaria."
+  },
+  "presidential": null,
+  "sources": [
+   {
+    "title": "Nebraska Revised Statutes 32-912",
+    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-912"
+   },
+   {
+    "title": "Nebraska Revised Statutes 32-702.01",
+    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-702.01"
+   },
+   {
+    "title": "Nebraska Secretary of State, How nonpartisan voting works in Nebraska primary elections",
+    "url": "https://sos.nebraska.gov/elections/how-nonpartisan-voting-works-nebraska-primary-elections"
+   }
+  ],
+  "open_questions": [
+   "Both sections changed by LB 1075 (2026); 32-912 is operative July 18, 2026. Confirm 32-702.01's operative date.",
+   "Registration-change deadline (32-302, 32-321) not read.",
+   "Presidential: the U.S. Senate and House guarantee doesn't name president; not read."
+  ]
+ },
+ {
+  "abbr": "NV",
+  "type": "closed",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Only voters registered with a major party can vote in its primary. You can change your party affiliation even after regular registration closes.",
+   "es": "Solo los votantes registrados con un partido mayoritario pueden votar en su primaria. Puedes cambiar tu afiliación incluso después del cierre del registro regular."
+  },
+  "quote": "A registered voter may cast a primary ballot for a major political party at a primary election only if the registered voter designated ... an affiliation with that major political party.",
+  "cite": "NRS 293.257(3), 293.5832(1), 298.680",
+  "unaffiliated": {
+   "v": "no",
+   "en": "Not without joining the party, though Nevada lets you update your party affiliation after registration closes, including at the polls.",
+   "es": "No sin afiliarte al partido, aunque Nevada te deja actualizar tu afiliación después del cierre del registro, incluso en tu lugar de votación."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": 0,
+   "en": "A registered voter can update party affiliation after the close of registration.",
+   "es": "Un votante registrado puede actualizar su afiliación después del cierre del registro."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Same closed rule: you need to be affiliated with the party.",
+   "es": "La misma regla cerrada: debes estar afiliado al partido."
+  },
+  "sources": [
+   {
+    "title": "Nevada Revised Statutes chapter 293",
+    "url": "https://www.leg.state.nv.us/NRS/NRS-293.html"
+   },
+   {
+    "title": "Nevada Revised Statutes chapter 298",
+    "url": "https://www.leg.state.nv.us/NRS/NRS-298.html"
+   }
+  ],
+  "open_questions": [
+   "293.5832 lists the update methods (online, early voting, election day) and provisional-ballot cases; the methods each clerk offers vary. Read 293.5832(2) before writing the plain rule.",
+   "Ballot Question 3 (2024): not read on an official results page; leads say it failed."
+  ]
+ },
+ {
+  "abbr": "NH",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Undeclared voters can choose a Democratic or Republican ballot at the polls, which makes them party members, and they can switch back to undeclared before leaving.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes no declarados pueden elegir la boleta demócrata o republicana en su lugar de votación, lo que los hace miembros de ese partido, y pueden volver a no declarados antes de salir."
+  },
+  "quote": "When you ... obtain a ballot for a party in a state or presidential primary, you become a registered member of that party.",
+  "cite": "RSA 654:34, 659:14",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes. You become a member of that party when you take its ballot, and you can return to undeclared by filling out a card or signing a list at the polls.",
+   "es": "Sí. Te vuelves miembro del partido al recibir su boleta, y puedes volver a no declarado llenando una tarjeta o firmando una lista en el lugar de votación."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Party members can't change between the first Wednesday in June and the state primary. Starting January 1, 2028, the window opens on the first Friday in March.",
+   "es": "Los miembros de un partido no pueden cambiar entre el primer miércoles de junio y la primaria estatal. A partir del 1 de enero de 2028, el periodo empieza el primer viernes de marzo."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Undeclared voters can also choose a party ballot in the presidential primary.",
+   "es": "Los votantes no declarados también pueden elegir la boleta de un partido en la primaria presidencial."
+  },
+  "sources": [
+   {
+    "title": "New Hampshire RSA 654:34",
+    "url": "https://gc.nh.gov/rsa/html/LXIII/654/654-34.htm"
+   },
+   {
+    "title": "New Hampshire RSA 659:14",
+    "url": "https://gc.nh.gov/rsa/html/LXIII/659/659-14.htm"
+   },
+   {
+    "title": "New Hampshire Secretary of State, Voting in Party Primaries",
+    "url": "https://www.sos.nh.gov/elections/frequently-asked-questions/voting-party-primaries"
+   }
+  ],
+  "open_questions": [
+   "2026 Laws ch. 44 (HB 481 per Perplexity), eff. Jan. 1, 2028: new switch window; Perplexity says it also moves the state primary to June. Read the chapter law.",
+   "The presidential-primary switch cutoff for party members not read."
+  ]
+ },
+ {
+  "abbr": "NJ",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Unaffiliated voters can declare a party up to and including primary day and vote its ballot; the affiliation stays until they change it.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes no afiliados pueden declarar un partido hasta el día de la primaria inclusive y votar su boleta; la afiliación sigue hasta que la cambien."
+  },
+  "quote": "A registered voter currently not affiliated with a political party may declare their party affiliation up to and including Primary Election day.",
+  "cite": "N.J.S.A. 19:23-45 (as described by the Division of Elections)",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes, by declaring a party, even on primary day. The affiliation stays.",
+   "es": "Sí, declarando un partido, incluso el día de la primaria. La afiliación se mantiene."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": 55,
+   "en": "A party member who wants to switch must file 55 days before the primary.",
+   "es": "Un miembro de un partido que quiere cambiar debe presentar el formulario 55 días antes de la primaria."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "New Jersey Division of Elections, Party Affiliation Declaration",
+    "url": "https://www.nj.gov/state/elections/voter-party-affiliation-declaration.shtml"
+   }
+  ],
+  "open_questions": [
+   "N.J.S.A. 19:23-45 and P.L. 2023 c.281 not read.",
+   "Presidential rule not read."
+  ]
+ },
+ {
+  "abbr": "NM",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Major-party members vote in their own party's primary. Voters who declined to name a party can choose one major party's ballot without changing their registration.",
+   "es": "Los miembros de un partido mayoritario votan en la primaria de su partido. Los votantes que no indicaron partido pueden elegir la boleta de un partido mayoritario sin cambiar su registro."
+  },
+  "quote": "voters who are not registered with a qualified political party may also participate in the election by selecting which major party's ballot they want to vote on",
+  "cite": "NMSA 1978 §1-4-15 (2025 SB 16, effective July 1, 2025)",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes, since July 1, 2025. Pick a major party's ballot; your registration doesn't change.",
+   "es": "Sí, desde el 1 de julio de 2025. Eliges la boleta de un partido mayoritario; tu registro no cambia."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": 28,
+   "en": "Major-party members must be registered with the party 28 days before Election Day, and can't switch to the other major party once voting starts.",
+   "es": "Los miembros de un partido mayoritario deben estar registrados con el partido 28 días antes de la elección, y no pueden cambiarse al otro partido mayoritario una vez que empieza la votación."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "New Mexico Secretary of State, Semi-Open Primaries",
+    "url": "https://www.sos.nm.gov/sos-static/semi-open-primaries.html"
+   },
+   {
+    "title": "2025 SB 16 (final)",
+    "url": "https://www.nmlegis.gov/sessions/25%20Regular/final/SB0016.PDF"
+   }
+  ],
+  "open_questions": [
+   "Minor-party members: Perplexity says they can switch to a major party or decline-to-state through same-day registration. Not read.",
+   "Presidential (§1-15A-2, amended by SB 16 per Perplexity) not read."
+  ]
+ },
+ {
+  "abbr": "NY",
+  "type": "closed",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Only a party's enrolled voters can vote in its primary.",
+   "es": "Solo los votantes inscritos en un partido pueden votar en su primaria."
+  },
+  "quote": "any change of enrollment received by the board of elections after February fourteenth and before or on seven days after the June primary shall take effect on the seventh day after the June primary",
+  "cite": "N.Y. Election Law §5-304(3)",
+  "unaffiliated": {
+   "v": "no",
+   "en": "No. Unenrolled voters must enroll in a party by February 14 to vote in its June primary.",
+   "es": "No. Los votantes sin inscripción deben inscribirse en un partido a más tardar el 14 de febrero para votar en su primaria de junio."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Changes must reach the county board by February 14; later changes take effect after the June primary.",
+   "es": "Los cambios deben llegar a la junta del condado a más tardar el 14 de febrero; los posteriores entran en vigor después de la primaria de junio."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "N.Y. Election Law §5-304",
+    "url": "https://www.nysenate.gov/legislation/laws/ELN/5-304"
+   }
+  ],
+  "open_questions": [
+   "First-time registrants: different timing per Perplexity; not read.",
+   "Presidential primary (§8-100) not read."
+  ]
+ },
+ {
+  "abbr": "NC",
+  "type": "partial",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Party members vote in their own party's primary. Unaffiliated voters can vote in one party's primary of their choice.",
+   "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes no afiliados pueden votar en la primaria del partido que elijan."
+  },
+  "quote": "Unaffiliated voters shall be allowed to vote in one primary of the voter's choosing",
+  "cite": "G.S. 163-119, 163-82.17(d), 163-213.7",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Yes. Tell the poll worker which party's primary you want.",
+   "es": "Sí. Dile al trabajador electoral en qué primaria quieres votar."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "Change your party or unaffiliated status by the voter registration deadline for that primary.",
+   "es": "Cambia tu partido o tu condición de no afiliado antes de la fecha límite de registro para esa primaria."
+  },
+  "by_party": null,
+  "presidential": {
+   "en": "Same rule: unaffiliated voters can take one party's presidential primary ballot.",
+   "es": "La misma regla: los votantes no afiliados pueden elegir la boleta de un partido en la primaria presidencial."
+  },
+  "sources": [
+   {
+    "title": "N.C. G.S. 163-119",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-119.html"
+   },
+   {
+    "title": "N.C. G.S. 163-82.17",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.17.html"
+   },
+   {
+    "title": "N.C. G.S. 163-213.7",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-213.7.html"
+   }
+  ],
+  "open_questions": [
+   "Registration deadline in days (163-82.6) not read."
+  ]
+ },
+ {
+  "abbr": "ND",
+  "type": "open",
+  "checked": "2026-11-16",
+  "rule": {
+   "en": "Every voter gets one primary ballot with a section for each party, and voting in more than one party's section rejects the party ballot.",
+   "es": "Cada votante recibe una boleta de primaria con una sección por partido, y votar en más de una sección invalida la boleta de partido."
+  },
+  "quote": "if the voter votes for candidates of more than one political party the voter's political party ballot will be rejected",
+  "cite": "N.D.C.C. 16.1-11-22",
+  "unaffiliated": {
+   "v": "yes",
+   "en": "Every voter can vote in one party's section.",
+   "es": "Todos los votantes pueden votar en la sección de un partido."
+  },
+  "change": {
+   "v": "yes",
+   "deadline_days": null,
+   "en": "No party registration to change.",
+   "es": "No hay afiliación que cambiar."
+  },
+  "by_party": null,
+  "presidential": null,
+  "sources": [
+   {
+    "title": "N.D.C.C. chapter 16.1-11",
+    "url": "https://www.ndlegis.gov/cencode/t16-1c11.pdf"
+   }
+  ],
+  "open_questions": [
+   "'No voter registration' is general knowledge, not read on an official page in this pass. Read the Secretary of State page.",
+   "Presidential (party-run, 16.1-11-02 to -04 per ChatGPT) not read."
+  ]
+ }
+]
