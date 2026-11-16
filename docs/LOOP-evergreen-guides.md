@@ -31,7 +31,7 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Done Nov 16 |
 | 8a | Batch 3 open items (same method as 7a) | Done Nov 16 |
 | 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | Done Nov 16 |
-| 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | Next |
+| 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | Done Nov 16 |
 | 10 | Drafts: primary elections guide, open and closed primaries guide (EN, then ES) | Mar to Jun 2027 per plan |
 
 Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labels, `build/election.json` for the next cycle).
@@ -95,7 +95,17 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 - State pages: no primary type or party-rule facts on them (searched all 51 state-facts files), so nothing stale there.
 - Other runoff rows (GA, OK, SC, TX) match the batch 2 and 3 reads.
 
+### November 16: Pass 9, Merge
+
+- `docs/research/primaries-states.json`: 51 rows. Counts: partial 16, open 11, closed 10, open_record 7, other 4, top2 2, top4 1.
+- Nevada relabeled partial (NRS 293.5832); DC partial from 2028 (Initiative 83 funded); Alaska on hold until 24ESEG is
+  certified. Open questions in `docs/research/primaries-open-questions.md`.
+- Feeds: `/voting/open-and-closed-primaries/` and `/voting/primary-elections/` (pass 10, drafts).
+
 ## Resume Here
 
-Pass 9: merge the three batch files into one 51-row file, recount types, apply the Nov 14 labeling rule across batches,
-settle AK (Ballot Measure 2 certification) and DC (Initiative 83), and list every row's open questions in one place.
+The research passes are done. Pass 10 (drafts) is scheduled for Mar to Jun 2027 in the guides plan; before then:
+1. Recheck Alaska after the 2026 results are certified (24ESEG).
+2. Tennessee: find an official state source (Division of Elections) for the primary rule.
+3. Read the 10 missing presidential rules (OH, OR, PA, RI, SD, TN, UT, WI, WV, WY).
+4. Push: the runoff guide fix (`ca6c077`) is committed but not pushed.

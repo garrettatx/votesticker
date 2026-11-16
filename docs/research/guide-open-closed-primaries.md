@@ -388,3 +388,39 @@ Prompt: `primaries-batch3-open-items-prompt.md` (Perplexity Search). Leads read 
 **Still open:** Tennessee (state page on no party registration, current code text); Ohio manual (403 to curl); presidential rules
 for OH, OR, PA, RI, SD, TN, UT, WV, WI, WY (Perplexity leads in session aa813b98; read before use). Rhode Island lead: the
 2024 delegate plans describe the old affiliation rule, so don't reuse them.
+
+# Merge: All 51 Rows (Pass 9, Nov 16, 2026)
+
+One file: `docs/research/primaries-states.json` (batch files kept as history). Open questions for every row, in one place:
+`docs/research/primaries-open-questions.md` (92 items).
+
+## Counts
+
+- **closed** (10): CT, DE, FL, KY, MD, NY, OK, OR, PA, WY
+- **partial** (16): AZ, CO, DC, ID, KS, MA, ME, NC, NE, NH, NJ, NM, NV, RI, SD, WV
+- **open** (11): HI, MI, MN, MO, MS, MT, ND, SC, VA, VT, WI
+- **open_record** (7): AL, AR, GA, IA, IL, OH, TX
+- **top2** (2): CA, WA
+- **top4** (1): AK
+- **other** (4): IN, LA, TN, UT
+
+## Changes Made in the Merge
+
+1. **Nevada relabeled closed to partial** under the Nov 14 rule: NRS 293.5832 lets registered voters update their party
+   after registration closes and vote in that election, so an unaffiliated voter can join a major party at primary time.
+2. **District of Columbia labeled partial, from 2028:** D.C. Law 25-295 (Initiative 83) opens party primaries to
+   independents; the Council funded it for the 2028 primaries. The 2026 primary was closed. The CFO certification and a
+   DCBOE rollout plan were not found; recheck before 2028.
+3. **Alaska stays on hold:** 2026 initiative 24ESEG had no certified result on Nov 16 (unofficial results showed it failing).
+   Keep top4 and recheck after certification.
+4. **Presidential field:** an empty field now always means "not read." AR, FL and IL (same rule as the regular primary)
+   now say so. Not read: OH, OR, PA, RI, SD, TN, UT, WI, WV, WY.
+5. **Labeling rule check:** every partial row lets unaffiliated voters get a party ballot on primary day (by declaring,
+   joining, or party opt-in); every closed row requires joining before primary day. Rows where the answer depends on the
+   party (SD, UT, WV, ID, OR, MD) carry a `by_party` note, and their label reflects the most recent cycle read.
+
+## Before Publishing
+
+- Tennessee has no official source yet (row on hold).
+- Rows labeled from a cycle-specific party choice (OK, OR, SD, UT, WV, NE, ID) need a recheck date in the guide.
+- Spanish text in every row follows `docs/spanish-style.md` ("lugar de votación", no "casilla").
