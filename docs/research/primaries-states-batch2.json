@@ -21,17 +21,27 @@
    "es": "A más tardar el 31 de diciembre del año anterior a la primaria, y debes seguir en ese partido hasta el día de la primaria."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "The presidential primary is the first Tuesday after the third Monday in May, with the same closed rule. A party can choose a caucus instead by telling the State Board by December 31 of the year before; then there's no primary for that party.",
+   "es": "La primaria presidencial es el primer martes después del tercer lunes de mayo, con la misma regla cerrada. Un partido puede elegir un caucus en su lugar si avisa a la Junta Estatal antes del 31 de diciembre del año anterior; en ese caso no hay primaria para ese partido."
+  },
   "sources": [
    {
     "title": "Kentucky State Board of Elections, 2026 Primary Election Officer Guide",
     "url": "https://elect.ky.gov/Voters/Documents/2026%20Primary%20Election%20Officer%20Guide%20Final%20Version%20Color.pdf"
+   },
+   {
+    "title": "KRS 118.561",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27658"
+   },
+   {
+    "title": "KRS 118.555",
+    "url": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=27656"
    }
   ],
   "open_questions": [
    "KRS 116.055 not read on the legislature's site; the rule is quoted from the State Board's 2026 officer guide.",
-   "New-voter exception (registered by the registration deadline, no party change after Dec. 31) was a Perplexity lead; not read.",
-   "Presidential rule not read."
+   "New-voter exception (registered by the registration deadline, no party change after Dec. 31) was a Perplexity lead; not read."
   ]
  },
  {
@@ -51,9 +61,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Members of one party can't vote in another party's closed primary. The switch deadline was not read on an official page in this pass.",
-   "es": "Los miembros de un partido no pueden votar en la primaria cerrada de otro partido. La fecha límite para cambiar no se leyó en una página oficial en esta revisión."
+   "deadline_days": 30,
+   "en": "Members of one party can't vote in another party's closed primary. To change your party, the Secretary of State says do it 30 days before the election in person or by mail, or 20 days before online.",
+   "es": "Los miembros de un partido no pueden votar en la primaria cerrada de otro partido. Para cambiar de partido, la Secretaría de Estado indica hacerlo 30 días antes de la elección en persona o por correo, o 20 días antes por internet."
   },
   "by_party": null,
   "presidential": null,
@@ -65,12 +75,19 @@
    {
     "title": "Louisiana Secretary of State, Types of Elections",
     "url": "https://www.sos.la.gov/elections-voting/types-of-elections"
+   },
+   {
+    "title": "Louisiana Legislature, Act 7 (HB 842) of the 2026 Regular Session, digest",
+    "url": "https://www.legis.la.gov/LEGIS/ViewDocument.aspx?d=1486764"
+   },
+   {
+    "title": "Louisiana Secretary of State, release May 14, 2026",
+    "url": "https://www.sos.la.gov/media/dcvl5ojl/051426-fall-house-races.pdf"
    }
   ],
   "open_questions": [
-   "Types of Elections page: 'In 2026, U.S. Representatives will run in an open primary election on November 3, 2026.' Perplexity names Act 7 of the 2026 Regular Session; act not read. Check whether the exception covers 2028.",
+   "Act 7 of 2026 (HB 842) digest: 'New law, for 2026 only, provides that representative in Congress is not a party primary office.' From 2028, U.S. House goes back to closed party primaries unless the law changes again; the rule text must say 2026 only.",
    "R.S. 18:410.3 and the list of party primary offices not read on legis.la.gov.",
-   "Registration-change deadline (Perplexity: 30 days in person or by mail, 20 online) not read.",
    "Presidential primary (R.S. 18:1280.21) not read; Perplexity says it stays closed to No Party voters."
   ]
  },
@@ -91,9 +108,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "A voter who withdraws from a party can't vote in a primary for 15 days after filing.",
-   "es": "Un votante que se retira de un partido no puede votar en una primaria durante 15 días después de presentar su solicitud."
+   "deadline_days": 15,
+   "en": "You can't vote in a primary for 15 days after changing or withdrawing your enrollment, and you must have been in your party for 3 months before you can change.",
+   "es": "No puedes votar en una primaria durante 15 días después de cambiar o retirar tu afiliación, y debes llevar 3 meses en tu partido antes de poder cambiarlo."
   },
   "by_party": null,
   "presidential": {
@@ -112,10 +129,13 @@
    {
     "title": "Maine Revised Statutes 21-A §441",
     "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec441.html"
+   },
+   {
+    "title": "Maine Revised Statutes 21-A §144",
+    "url": "https://legislature.maine.gov/statutes/21-A/title21-Asec144.html"
    }
   ],
   "open_questions": [
-   "Enrolling or switching deadline (§144; Perplexity: 15 days, plus a three-month wait after enrolling) not read.",
    "Ranked-choice voting in primaries is outside this row."
   ]
  },
@@ -131,20 +151,23 @@
   "cite": "Md. Election Law §8-202(c), §3-303",
   "unaffiliated": {
    "v": "no",
-   "en": "Not unless a party opens its primary; check the State Board for the current cycle.",
-   "es": "No, salvo que un partido abra su primaria; consulta a la Junta Estatal para el ciclo actual."
+   "en": "No. For the 2026 primary, the State Board says unaffiliated voters could vote only in nonpartisan primaries, such as for school board.",
+   "es": "No. Para la primaria de 2026, la Junta Estatal indica que los votantes no afiliados solo podían votar en primarias no partidistas, como la de la junta escolar."
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Party changes are not processed while registration is closed before an election.",
-   "es": "Los cambios de partido no se procesan mientras el registro está cerrado antes de una elección."
+   "deadline_days": 21,
+   "en": "Change your party by the close of registration, 21 days before the primary.",
+   "es": "Cambia de partido antes del cierre del registro, 21 días antes de la primaria."
   },
   "by_party": {
    "en": "A party can open its primary by notifying the State Board at least six months before the primary.",
    "es": "Un partido puede abrir su primaria si avisa a la Junta Estatal al menos seis meses antes."
   },
-  "presidential": null,
+  "presidential": {
+   "en": "In presidential years the primary moves to the fourth Tuesday in April, and parties may use it to elect convention delegates. The same party rules apply.",
+   "es": "En los años de elección presidencial la primaria pasa al cuarto martes de abril, y los partidos pueden usarla para elegir delegados a la convención. Se aplican las mismas reglas de partido."
+  },
   "sources": [
    {
     "title": "Maryland Election Law §8-202",
@@ -153,12 +176,22 @@
    {
     "title": "Maryland Election Law §3-303",
     "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-303.pdf"
+   },
+   {
+    "title": "Maryland Election Law §3-302",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/3-302.pdf"
+   },
+   {
+    "title": "Maryland State Board of Elections, Primary Elections",
+    "url": "https://elections.maryland.gov/voting/primary.html"
+   },
+   {
+    "title": "Maryland Election Law §8-201",
+    "url": "https://mgaleg.maryland.gov/2026RS/Statute_Web/gel/8-201.pdf"
    }
   ],
   "open_questions": [
-   "Whether either major party filed an 8-202(c) notice for 2026 not read.",
-   "Registration close in days (Perplexity: 21 days, §3-302) not read.",
-   "Presidential rule not read."
+   "No 8-202(c) notice found; the State Board's primary page says unaffiliated voters 'will only be able to vote in any nonpartisan primary elections.' 2026 bills to let unaffiliated voters affiliate at the polls (HB 156) or vote in party primaries (HB 496) did not pass in the records read."
   ]
  },
  {
@@ -196,11 +229,19 @@
    {
     "title": "M.G.L. c.53 §38",
     "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter53/Section38"
+   },
+   {
+    "title": "Acts of 2022, chapter 92",
+    "url": "https://malegislature.gov/Laws/SessionLaws/Acts/2022/Chapter92"
+   },
+   {
+    "title": "M.G.L. c.51 §26",
+    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter51/Section26"
    }
   ],
   "open_questions": [
-   "Conflict: the Secretary's page says 'at least 10 days before the primary'; c.53 §38 as displayed bars changes from 'the twentieth day prior to any primary.' Find the later law (likely the registration-deadline change) before publishing a number.",
-   "Presidential primary date and rule not read."
+   "Acts 2022 c.92 §3 moved the registration deadline in c.51 §26 from the twentieth to the tenth day; the Secretary applies 10 days to party changes. c.53 §38 as displayed still says the twentieth day, and no act amending §38 was found. Publish 10 days with the Secretary's page as the source; note the statute text.",
+   "Presidential date (lead: first Tuesday in March) not read."
   ]
  },
  {
@@ -292,11 +333,11 @@
   "type": "open",
   "checked": "2026-11-16",
   "rule": {
-   "en": "Mississippi has no party registration. You choose one party's primary when you vote, and the law says you should intend to support that party's nominees.",
-   "es": "Misisipi no registra a los votantes por partido. Eliges la primaria de un partido al votar, y la ley dice que debes tener la intención de apoyar a los candidatos de ese partido."
+   "en": "Mississippi has no party registration. You choose one party's primary when you vote, and if there's a runoff you can't switch to the other party's runoff.",
+   "es": "Misisipi no registra a los votantes por partido. Eliges la primaria de un partido al votar, y si hay segunda vuelta no puedes pasarte a la segunda vuelta del otro partido."
   },
-  "quote": "Mississippi voters do not register by party affiliation and do not declare a party affiliation at the time of registration.",
-  "cite": "Miss. Code §23-15-575 (as quoted by the Secretary of State)",
+  "quote": "No person shall vote or attempt to vote in the second primary election of one (1) party when he or she has voted in the first primary election of another party.",
+  "cite": "Miss. Code §23-15-575; §23-15-1081, 1085",
   "unaffiliated": {
    "v": "yes",
    "en": "Every voter can vote in one party's primary.",
@@ -309,17 +350,24 @@
    "es": "No hay afiliación que cambiar."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "A party may hold a presidential primary on the second Tuesday in March if it tells the Secretary of State by December 1 of the year before. You can vote in only one party's presidential primary.",
+   "es": "Un partido puede hacer una primaria presidencial el segundo martes de marzo si avisa a la Secretaría de Estado antes del 1 de diciembre del año anterior. Solo puedes votar en la primaria presidencial de un partido."
+  },
   "sources": [
    {
-    "title": "Mississippi Secretary of State, Mississippi's Party Primary System (Sept. 10, 2014)",
-    "url": "https://www.sos.ms.gov/content/documents/pol_res/Presentation%20Mississippi%20Party%20Primary%20System.pdf"
+    "title": "Mississippi Secretary of State, Election Code compilation (§23-15-575, §23-15-1081, §23-15-1085)",
+    "url": "https://www.sos.ms.gov/sites/default/files/elections/MSCODE_Elections.pdf"
+   },
+   {
+    "title": "Mississippi Secretary of State, Blue Book 2024 to 2028, Elections chapter",
+    "url": "https://www.sos.ms.gov/content/documents/ed_pubs/pubs/BlueBook24-28/6%20%E2%80%93%20Elections.pdf"
    }
   ],
   "open_questions": [
-   "Only official source read is a 2014 Secretary of State presentation. Find a current SOS page before publishing.",
-   "Runoff lock (§97-13-35, per Perplexity) not read.",
-   "§23-15-575 is on a commercial code site only; not read there."
+   "Correction: the current §23-15-575 (amended 2017) is a crossover rule, not the 'intend to support the nominees' rule that the 2014 SOS presentation, Perplexity and ChatGPT described. Use the current text.",
+   "Blue Book 2024 to 2028: 'No Mississippian is required to declare a party preference in order to register to vote.'",
+   "The compilation's revision date was not found; it includes 2017 amendments."
   ]
  },
  {
@@ -344,7 +392,10 @@
    "es": "No hace falta cambiar nada para elegir la boleta de otro partido. Misuri permite anotar un partido en el registro (115.628), pero eso no limita la boleta de la primaria."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "Missouri no longer holds a state presidential primary; the law that set it (115.755) was repealed in 2022. The parties choose their own method.",
+   "es": "Misuri ya no hace una primaria presidencial estatal; la ley que la establecía (115.755) se derogó en 2022. Los partidos eligen su propio método."
+  },
   "sources": [
    {
     "title": "Missouri Secretary of State, Voting Questions",
@@ -357,10 +408,14 @@
    {
     "title": "RSMo 115.628",
     "url": "https://www.revisor.mo.gov/main/OneSection.aspx?section=115.628"
+   },
+   {
+    "title": "RSMo 115.755 (repealed, L. 2022 H.B. 1878)",
+    "url": "https://revisor.mo.gov/main/OneSection.aspx?section=115.755"
    }
   ],
   "open_questions": [
-   "Presidential: whether Missouri still holds a state presidential primary or the parties choose delegates themselves not read."
+   "'The parties choose their own method' is an inference from the repeal; read a party or SOS page for 2028."
   ]
  },
  {
@@ -385,7 +440,10 @@
    "es": "No hay afiliación que cambiar (deducido de las reglas de la boleta)."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "The presidential primary is held the same day as the regular primary in presidential years.",
+   "es": "La primaria presidencial se hace el mismo día que la primaria regular en los años de elección presidencial."
+  },
   "sources": [
    {
     "title": "MCA 13-10-301",
@@ -394,12 +452,14 @@
    {
     "title": "MCA 13-10-209",
     "url": "https://leg.mt.gov/bills/mca/title_0130/chapter_0100/part_0020/section_0090/0130-0100-0020-0090.html"
+   },
+   {
+    "title": "MCA 13-10-401 (2025)",
+    "url": "https://leg.mt.gov/bills/mca/title_0130/chapter_0100/part_0040/section_0010/0130-0100-0040-0010.html"
    }
   ],
   "open_questions": [
-   "The MCA pages read are the 2023 code; check for 2025 changes.",
-   "An SOS page saying Montana has no party registration not read.",
-   "Presidential (13-10-401, same day as the primary per Perplexity) not read."
+   "An SOS page saying Montana has no party registration not read."
   ]
  },
  {
@@ -419,9 +479,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Change your registration before the registration deadline; deadline not read in this pass.",
-   "es": "Cambia tu registro antes de la fecha límite de registro; la fecha no se leyó en esta revisión."
+   "deadline_days": 11,
+   "en": "Register or change your party by the second Friday before the election in person, or the third Friday before by mail.",
+   "es": "Regístrate o cambia de partido a más tardar el segundo viernes antes de la elección en persona, o el tercer viernes antes por correo."
   },
   "by_party": {
    "en": "A party that wants to let nonpartisan voters in files a letter and its rule with the Secretary of State at least 60 days before the primary.",
@@ -440,11 +500,18 @@
    {
     "title": "Nebraska Secretary of State, How nonpartisan voting works in Nebraska primary elections",
     "url": "https://sos.nebraska.gov/elections/how-nonpartisan-voting-works-nebraska-primary-elections"
+   },
+   {
+    "title": "Nebraska Revised Statutes 32-302",
+    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-302"
+   },
+   {
+    "title": "Nebraska Revised Statutes 32-321",
+    "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-321"
    }
   ],
   "open_questions": [
    "Both sections changed by LB 1075 (2026); 32-912 is operative July 18, 2026. Confirm 32-702.01's operative date.",
-   "Registration-change deadline (32-302, 32-321) not read.",
    "Presidential: the U.S. Senate and House guarantee doesn't name president; not read."
   ]
  },
@@ -590,7 +657,10 @@
    "es": "Los miembros de un partido mayoritario deben estar registrados con el partido 28 días antes de la elección, y no pueden cambiarse al otro partido mayoritario una vez que empieza la votación."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "The presidential primary is held on the same date as the regular primary, and you vote on only one party's ballot.",
+   "es": "La primaria presidencial se hace el mismo día que la primaria regular, y votas en la boleta de un solo partido."
+  },
   "sources": [
    {
     "title": "New Mexico Secretary of State, Semi-Open Primaries",
@@ -603,7 +673,7 @@
   ],
   "open_questions": [
    "Minor-party members: Perplexity says they can switch to a major party or decline-to-state through same-day registration. Not read.",
-   "Presidential (§1-15A-2, amended by SB 16 per Perplexity) not read."
+   "SB 16 §8 amended 1-15A-2; whether declined-to-state voters can take a presidential ballot (Perplexity: yes, via 1-12-7) not read in full."
   ]
  },
  {
@@ -628,16 +698,23 @@
    "es": "Los cambios deben llegar a la junta del condado a más tardar el 14 de febrero; los posteriores entran en vigor después de la primaria de junio."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "A separate presidential-year primary for convention delegates is set by law for the first Tuesday in February, but the legislature often moves it. Check the year's date.",
+   "es": "Por ley, hay una primaria aparte en los años de elección presidencial para elegir delegados a la convención, fijada para el primer martes de febrero, pero la Legislatura suele cambiarla. Consulta la fecha del año."
+  },
   "sources": [
    {
     "title": "N.Y. Election Law §5-304",
     "url": "https://www.nysenate.gov/legislation/laws/ELN/5-304"
+   },
+   {
+    "title": "N.Y. Election Law §8-100",
+    "url": "https://www.nysenate.gov/legislation/laws/ELN/8-100"
    }
   ],
   "open_questions": [
    "First-time registrants: different timing per Perplexity; not read.",
-   "Presidential primary (§8-100) not read."
+   "Election Law §8-100(1)(a): spring primary 'on the first Tuesday in February unless otherwise changed by an act of the legislature'; Perplexity says 2024 was April 2. Same enrollment rule assumed (inference)."
   ]
  },
  {
@@ -657,9 +734,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Change your party or unaffiliated status by the voter registration deadline for that primary.",
-   "es": "Cambia tu partido o tu condición de no afiliado antes de la fecha límite de registro para esa primaria."
+   "deadline_days": 25,
+   "en": "Change your party or unaffiliated status by the registration deadline, 25 days before the primary.",
+   "es": "Cambia tu partido o tu condición de no afiliado antes de la fecha límite de registro, 25 días antes de la primaria."
   },
   "by_party": null,
   "presidential": {
@@ -678,11 +755,13 @@
    {
     "title": "N.C. G.S. 163-213.7",
     "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-213.7.html"
+   },
+   {
+    "title": "N.C. G.S. 163-82.6",
+    "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-82.6.html"
    }
   ],
-  "open_questions": [
-   "Registration deadline in days (163-82.6) not read."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "ND",
@@ -706,16 +785,22 @@
    "es": "No hay afiliación que cambiar."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "No state presidential primary. The parties run their own caucus or primary, without state election officials or equipment.",
+   "es": "No hay primaria presidencial estatal. Los partidos organizan su propio caucus o primaria, sin funcionarios ni equipo electoral del estado."
+  },
   "sources": [
    {
     "title": "N.D.C.C. chapter 16.1-11",
     "url": "https://www.ndlegis.gov/cencode/t16-1c11.pdf"
+   },
+   {
+    "title": "North Dakota Secretary of State, release Feb. 22, 2024",
+    "url": "https://www.sos.nd.gov/news/political-parties-conducting-presidential-caucusesprimary"
    }
   ],
   "open_questions": [
-   "'No voter registration' is general knowledge, not read on an official page in this pass. Read the Secretary of State page.",
-   "Presidential (party-run, 16.1-11-02 to -04 per ChatGPT) not read."
+   "'No voter registration' is general knowledge, not read on an official page in this pass. Read the Secretary of State page."
   ]
  }
 ]

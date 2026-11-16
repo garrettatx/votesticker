@@ -43,8 +43,13 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 - 18 rows read on official pages: `docs/research/primaries-states-batch2.json`. Findings, conflicts and the tool
   comparison are in the Batch 2 section of `docs/research/guide-open-closed-primaries.md`.
 
+### November 16: Batch 2 Open Items
+
+- Researched the batch 2 open items (Batch 2 Open Items section of the research doc). Corrections: Mississippi's
+  §23-15-575 is now a crossover ban, not an intent rule; Louisiana's U.S. House exception is for 2026 only.
+- Gemini (regular chat) had no live search again. Next time, test Deep Research with Google Search checked under Sources.
+
 ## Resume Here
 
 Next: pass 8, batch 3 (OH to WY, 16 rows). Send the prompt to Perplexity first, and to ChatGPT and Gemini for comparison.
-Before the merge (pass 9): the Massachusetts 10-versus-20-day conflict, a current Mississippi source, Louisiana's 2026
-House exception (Act 7), and one presidential-rules pass for the 12 states not read in batch 2.
+Before the merge (pass 9): presidential rules for LA, MA, NE and NJ, and the open questions left in each batch 2 row.

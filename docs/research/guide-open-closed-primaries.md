@@ -294,3 +294,26 @@ Counts: partial 7 (ME, MA, NE, NH, NJ, NM, NC); open 6 (MI, MN, MS, MO, MT, ND);
 1. **Perplexity:** claimed the project instructions exclude ballot measures, and skipped Nevada's Question 3 and other 2026 measures.
 2. **ChatGPT:** for Massachusetts, cited c.53 §38's 20-day window as the rule without seeing the Secretary's 10-day page. For Nevada it called the primary closed without the same-day affiliation update in 293.5832.
 3. **Gemini:** gave no sources.
+
+## Batch 2 Open Items, Researched (Nov 16, 2026)
+
+Prompt: `primaries-open-items-prompt.md`, sent to Perplexity, ChatGPT and Gemini, then my own web searches. Perplexity
+gave the most; ChatGPT returned only home-page links; Gemini (regular chat, Pro) again said it had no live search.
+Every item below was then read on the official page.
+
+| Item | Finding | Source read |
+|---|---|---|
+| Massachusetts 10 vs 20 days | Acts 2022 c.92 §3 moved the registration deadline (c.51 §26) to the tenth day; the Secretary applies 10 days to party changes. c.53 §38 still says the twentieth day and no amending act was found. Publish 10 days, cite the Secretary, note the statute | Acts 2022 c.92; c.51 §26; c.53 §38; SOS page |
+| Mississippi | **Correction:** current §23-15-575 (amended 2017) is a crossover ban, including first primary to runoff; the "intend to support" rule is gone. No party registration (Blue Book 2024 to 2028). Presidential: second Tuesday in March if a party gives notice by Dec. 1 (§23-15-1081, 1085) | SOS Election Code compilation; Blue Book |
+| Maryland | State Board: unaffiliated voters "will only be able to vote in any nonpartisan primary elections." Registration and party changes close 21 days out (§3-302). Presidential-year primary: fourth Tuesday in April (§8-201) | §3-302, §8-201; SBE primary page |
+| Louisiana | Act 7 (HB 842) of 2026: U.S. House is not a party primary office "for 2026 only." Party change: 30 days in person or by mail, 20 online (SOS) | Act 7 digest; SOS release May 14, 2026; SOS closed-primary page |
+| Kentucky presidential | First Tuesday after the third Monday in May, closed; a party may use a caucus instead (notice by Dec. 31) | KRS 118.561, 118.555 |
+| Missouri presidential | 115.755 repealed 2022 (H.B. 1878): no state presidential primary | RSMo 115.755 |
+| Montana presidential | Same day as the regular primary | MCA 13-10-401 (2025) |
+| New Mexico presidential | Same date as the primary; one party's ballot | 2025 SB 16 §8 (1-15A-2) |
+| New York presidential | Spring primary, first Tuesday in February unless changed by law | Election Law §8-100 |
+| North Dakota presidential | Party-run caucus or primary, not state-run | SOS release Feb. 22, 2024 |
+| Day counts | ME: 15-day wait after a change, 3 months in a party before changing (§144); NE: second Friday in person, third Friday by mail (32-302, 32-321); NC: 25 days (163-82.6) | Statutes listed |
+
+**Still open:** presidential rules for Louisiana, Massachusetts, Nebraska and New Jersey (leads: LA closed to No Party
+voters; MA first Tuesday in March; NJ same day as the June primary under 19:23-40). Plus the items listed in each JSON row.
