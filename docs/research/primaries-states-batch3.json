@@ -51,24 +51,32 @@
   "change": {
    "v": "yes",
    "deadline_days": null,
-   "en": "Change your party before April 1 of an even-numbered year; changes aren't allowed from April 1 through August 31.",
-   "es": "Cambia de partido antes del 1 de abril de un año par; no se permiten cambios del 1 de abril al 31 de agosto."
+   "en": "You can change your party anytime except April 1 through August 31 of even-numbered years; the last day before that window is March 31.",
+   "es": "Puedes cambiar de partido en cualquier momento, salvo del 1 de abril al 31 de agosto de los años pares; el último día antes de ese periodo es el 31 de marzo."
   },
   "by_party": {
    "en": "Each party decides every two years whether independents may vote in its primaries, by notifying the State Election Board.",
    "es": "Cada partido decide cada dos años si los independientes pueden votar en sus primarias, avisando a la Junta Electoral del Estado."
   },
-  "presidential": null,
+  "presidential": {
+   "en": "The state holds presidential primaries for each recognized party under that cycle's party rules. In 2024 the Democratic Party also let registered independents vote; for 2026 and 2027 all primaries are closed.",
+   "es": "El estado hace primarias presidenciales para cada partido reconocido según las reglas de partido de ese ciclo. En 2024 el Partido Demócrata también dejó votar a los independientes registrados; para 2026 y 2027 todas las primarias son cerradas."
+  },
   "sources": [
    {
     "title": "Oklahoma State Election Board, release Dec. 10, 2025",
     "url": "https://oklahoma.gov/elections/newsroom/2025/december/oklahoma-s-recognized-political-parties-keep-primaries-closed.html"
+   },
+   {
+    "title": "Oklahoma State Election Board, Register to Vote",
+    "url": "https://oklahoma.gov/elections/voter-registration/register-to-vote.html"
+   },
+   {
+    "title": "Oklahoma State Election Board, presidential primary reminders, Feb. 2024",
+    "url": "https://oklahoma.gov/elections/newsroom/2024/february/state-election-board-offers-tips-and-reminders-ahead-of-presiden.html"
    }
   ],
-  "open_questions": [
-   "April 1 to August 31 freeze (26 O.S. 4-119) is a Perplexity lead; not read.",
-   "Presidential rule (26 O.S. 20-101) not read."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "OR",
@@ -87,9 +95,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Not read in this pass.",
-   "es": "No se leyó en esta revisión."
+   "deadline_days": 21,
+   "en": "Party members can't change party from the 20th day before the primary through primary day, so change by the 21st day before.",
+   "es": "Los miembros de un partido no pueden cambiar de partido desde el día 20 antes de la primaria hasta el día de la primaria, así que hazlo a más tardar el día 21 antes."
   },
   "by_party": {
    "en": "A major party can open its primary to nonaffiliated voters by filing a rule 90 days before the primary (February 18, 2026 for the 2026 primary).",
@@ -104,11 +112,14 @@
    {
     "title": "Oregon Secretary of State, 2026 Elections Calendar",
     "url": "https://sos.oregon.gov/elections/Documents/current-elections-calendar.pdf"
+   },
+   {
+    "title": "ORS chapter 247 (247.203)",
+    "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors247.html"
    }
   ],
   "open_questions": [
    "Whether any party filed a 2026 opening rule not read.",
-   "Party change deadline (lead: 21 days) not read.",
    "Presidential (lead: on the May primary ballot, ORS 254.115) not read."
   ]
  },
@@ -120,12 +131,12 @@
    "en": "Only a party's registered voters can vote in its primary.",
    "es": "Solo los votantes registrados con un partido pueden votar en su primaria."
   },
-  "quote": "Last day to change party enrollment or non-partisan enrollment.",
-  "cite": "2026 calendar, Pennsylvania Department of State",
+  "quote": "Pennsylvania has a closed primary system.",
+  "cite": "Pennsylvania Department of State, Types of Elections; 2026 calendar",
   "unaffiliated": {
    "v": "no",
-   "en": "Not read on an official page in this pass.",
-   "es": "No se leyó en una página oficial en esta revisión."
+   "en": "No, for party nominations. All voters can vote on ballot questions, constitutional amendments and special elections on a primary ballot.",
+   "es": "No, para las candidaturas de partido. Todos los votantes pueden votar en preguntas de la boleta, enmiendas constitucionales y elecciones especiales que aparezcan en la primaria."
   },
   "change": {
    "v": "yes",
@@ -137,12 +148,16 @@
   "presidential": null,
   "sources": [
    {
+    "title": "Pennsylvania Department of State, Types of Elections",
+    "url": "https://www.pa.gov/agencies/vote/elections/types-of-elections"
+   },
+   {
     "title": "Pennsylvania Department of State, 2026 election calendar",
     "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/2026-general-election-calendar.pdf"
    }
   ],
   "open_questions": [
-   "The closed-primary rule itself is not yet read on an official page (statute or DOS). Do not publish the type until it is.",
+   "Statute (25 P.S.) not read; the Department of State page is the source.",
    "Presidential rule not read."
   ]
  },
@@ -206,7 +221,10 @@
    "es": "No hay afiliación que cambiar. Si no votaste en la primaria, puedes votar en la segunda vuelta de cualquier partido."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "Each party holds its own state-run presidential primary, often on different days. You can vote in either one, but only one.",
+   "es": "Cada partido hace su propia primaria presidencial administrada por el estado, a menudo en días distintos. Puedes votar en cualquiera de las dos, pero solo en una."
+  },
   "sources": [
    {
     "title": "S.C. Code Title 7 Chapter 9",
@@ -215,12 +233,15 @@
    {
     "title": "SC State Election Commission, 2026 Primary FAQ",
     "url": "https://scvotes.gov/wp-content/uploads/2026/04/2026-04-26-Primary-FAQs.pdf"
+   },
+   {
+    "title": "SC State Election Commission, 2024 presidential primaries notice",
+    "url": "https://scvotes.gov/2024-presidential-primaries-rapidly-approaching-%EF%BF%BC/"
    }
   ],
   "open_questions": [
    "'No party registration' is from the Perplexity lead and the FAQ's structure; confirm the exact FAQ sentence.",
-   "7-9-20 lets party conventions add qualifications if consistent with law.",
-   "Presidential rule not read."
+   "7-9-20 lets party conventions add qualifications if consistent with law."
   ]
  },
  {
@@ -240,9 +261,9 @@
   },
   "change": {
    "v": "yes",
-   "deadline_days": null,
-   "en": "Not read in this pass (lead: registration form received 15 days before).",
-   "es": "No se leyó en esta revisión (pista: formulario recibido 15 días antes)."
+   "deadline_days": 15,
+   "en": "Register or change party at least 15 days before the election.",
+   "es": "Regístrate o cambia de partido al menos 15 días antes de la elección."
   },
   "by_party": {
    "en": "A party may admit voters with no party affiliation through its constitution or bylaws, filed by January 1 of the primary year.",
@@ -257,10 +278,13 @@
    {
     "title": "South Dakota Secretary of State, Register to Vote",
     "url": "https://sdsos.gov/elections-voting/voting/register-to-vote/default.aspx"
+   },
+   {
+    "title": "SDCL 12-4-5",
+    "url": "https://sdlegislature.gov/Statutes/12-4-5"
    }
   ],
   "open_questions": [
-   "Change deadline not read.",
    "Presidential rule not read."
   ]
  },
@@ -287,10 +311,17 @@
   },
   "by_party": null,
   "presidential": null,
-  "sources": [],
+  "sources": [
+   {
+    "title": "Tennessee General Assembly, 2023 Public Chapter Abstracts and Summaries (PC 473)",
+    "url": "https://www.capitol.tn.gov/Archives/Joint/publications/2023%20Public%20Chapter%20Abstracts%20and%20Summaries.pdf"
+   }
+  ],
   "open_questions": [
    "HOLD: T.C.A. 2-7-115(b) (party member, or declare allegiance at the polls) known only from a legislature bill page describing existing law. Tennessee's code is on a commercial site; find an SOS page.",
-   "Presidential (lead: March 5, 2024) not read."
+   "Presidential (lead: March 5, 2024) not read.",
+   "2025 SB 0123 (party declaration before voting in a primary) was withdrawn (bill page read); current law unchanged by it. Other 2025 to 2026 bills (HB 0405 and others) not checked.",
+   "2023 Public Chapter 473 summary (read): polling places must post that it is against the law to vote in a party's primary 'without being a bona fide member of or affiliated with that political party, or to declare allegiance to that party without the intent to affiliate.' Supports the rule but is not the code text; still need a state page on 'no party registration' (EAC instructions say so, federal source)."
   ]
  },
  {
@@ -315,16 +346,23 @@
    "es": "No hay cambio previo. La afiliación termina el 31 de diciembre de cada año."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "In presidential years the parties' presidential primaries are held with the March primary, under the same affiliation rules.",
+   "es": "En los años de elección presidencial, las primarias presidenciales de los partidos se hacen junto con la primaria de marzo, con las mismas reglas de afiliación."
+  },
   "sources": [
    {
     "title": "Texas Secretary of State, 2026 Candidate's Guide FAQ",
     "url": "https://www.sos.state.tx.us/elections/candidates/guide/2026/faqs.shtml"
+   },
+   {
+    "title": "Texas Secretary of State, 2024 presidential primary",
+    "url": "https://www.sos.state.tx.us/elections/candidates/guide/2024/president.shtml"
    }
   ],
   "open_questions": [
    "Election Code ch. 162 not read on statutes.capitol.texas.gov (fetch failed); the SOS FAQ cites the sections.",
-   "Presidential rule not read."
+   "'Same affiliation rules' for the presidential primary is an inference from ch. 162; the 2024 page states the date and that both parties held primaries."
   ]
  },
  {
@@ -339,8 +377,8 @@
   "cite": "Utah Code 20A-9-406(1), 20A-2-107",
   "unaffiliated": {
    "v": "yes",
-   "en": "Depends on the party; unaffiliated voters can also join a party at any time.",
-   "es": "Depende del partido; los votantes no afiliados también pueden afiliarse en cualquier momento."
+   "en": "Yes in the Democratic primary in 2026. Unaffiliated voters can also join a party at the polls on primary day.",
+   "es": "Sí en la primaria demócrata de 2026. Los votantes no afiliados también pueden afiliarse a un partido en el lugar de votación el día de la primaria."
   },
   "change": {
    "v": "yes",
@@ -349,8 +387,8 @@
    "es": "Los miembros de un partido deben cambiarse antes de la fecha límite: el 1 de abril en años sin elección presidencial, y el día después del cierre de candidaturas en años de elección presidencial."
   },
   "by_party": {
-   "en": "Each qualified party certifies by the first Monday of October of odd-numbered years whether unaffiliated voters and members of other parties may vote for its candidates.",
-   "es": "Cada partido calificado certifica a más tardar el primer lunes de octubre de los años impares si los votantes no afiliados y los miembros de otros partidos pueden votar por sus candidatos."
+   "en": "Each qualified party certifies who may vote in its primary. In 2026 the Democratic Party let all registered voters in, and the Republican Party only its own members.",
+   "es": "Cada partido calificado certifica quién puede votar en su primaria. En 2026 el Partido Demócrata dejó votar a todos los votantes registrados, y el Partido Republicano solo a sus miembros."
   },
   "presidential": null,
   "sources": [
@@ -365,10 +403,13 @@
    {
     "title": "Utah Lieutenant Governor, Register or Update",
     "url": "https://vote.utah.gov/register-to-vote-or-update-your-voter-registration/"
+   },
+   {
+    "title": "Utah Lieutenant Governor, 2026 Primary Election Certification",
+    "url": "https://vote.utah.gov/wp-content/uploads/2026/04/2026-Official-Primary-Election-Certification.pdf"
    }
   ],
   "open_questions": [
-   "2026 party certifications (lead: Democratic open to all, Republican members only) are in a scanned PDF; read it before naming parties.",
    "Presidential rule not read."
   ]
  },
@@ -434,7 +475,10 @@
    "es": "No hay afiliación que cambiar."
   },
   "by_party": null,
-  "presidential": null,
+  "presidential": {
+   "en": "When both parties hold presidential primaries, they're on the same day; you choose one, and choosing doesn't register you with the party.",
+   "es": "Cuando los dos partidos hacen primarias presidenciales, son el mismo día; eliges una, y elegirla no te registra con ese partido."
+  },
   "sources": [
    {
     "title": "Va. Code 24.2-530",
@@ -443,12 +487,15 @@
    {
     "title": "Virginia Department of Elections, release Feb. 24, 2026",
     "url": "https://www.elections.virginia.gov/news-releases/primary-election-moved-to-august-4-2.html"
+   },
+   {
+    "title": "Virginia Department of Elections, Jan. 2024 release",
+    "url": "https://www.elections.virginia.gov/news-releases/archive/2024/early-voting-for-presidential-primaries-begins-jan-19-1.html"
    }
   ],
   "open_questions": [
    "2026 primaries moved from June 16 to August 4 (release read); date is not part of the row.",
-   "Party choice of method (24.2-509) not read.",
-   "Presidential rule not read."
+   "Party choice of method (24.2-509) not read."
   ]
  },
  {
@@ -513,8 +560,8 @@
    "es": "Regístrate o cambia al menos 21 días antes de la elección."
   },
   "by_party": {
-   "en": "Each recognized party decides whether unaffiliated voters may vote its ballot.",
-   "es": "Cada partido reconocido decide si los votantes no afiliados pueden votar su boleta."
+   "en": "Each recognized party decides whether unaffiliated voters may vote its ballot. In 2026 the Republican primary was closed to them and the Democratic primary was open.",
+   "es": "Cada partido reconocido decide si los votantes no afiliados pueden votar su boleta. En 2026 la primaria republicana estuvo cerrada para ellos y la demócrata abierta."
   },
   "presidential": null,
   "sources": [
@@ -525,11 +572,15 @@
    {
     "title": "West Virginia Secretary of State, Elections FAQs",
     "url": "https://sos.wv.gov/elections/voter-information/elections-frequently-asked-questions-faqs"
+   },
+   {
+    "title": "West Virginia Secretary of State, 2026 primary certification release",
+    "url": "https://sos.wv.gov/article/secretary-state-kris-warner-announces-certification-2026-mid-term-primary-election-full"
    }
   ],
   "open_questions": [
-   "Lead: the Republican primary was closed to unaffiliated voters in 2026 and the Democratic primary open; SOS releases disagree on when the decision was made. Read the releases before naming parties.",
-   "3-1-35's text alone bars independents; the party-permission rule is in the SOS FAQ.",
+   "SOS releases disagree on whether the Republican committee voted in 2024 or 2025; publish 'for the 2026 primary' only.",
+   "Party choices can change each cycle; recheck before 2028.",
    "Presidential rule not read."
   ]
  },
@@ -541,8 +592,8 @@
    "en": "Wisconsin has no party registration. Any voter can choose one party's primary on the ballot.",
    "es": "Wisconsin no registra a los votantes por partido. Cualquier votante puede elegir la primaria de un partido en la boleta."
   },
-  "quote": null,
-  "cite": "Wisconsin Elections Commission (lead)",
+  "quote": "Wisconsin law allows voters to choose which political party's primary they wish to vote in without having to register to vote with a party affiliation or designation.",
+  "cite": "Wisconsin Elections Commission",
   "unaffiliated": {
    "v": "yes",
    "en": "Yes.",
@@ -563,7 +614,7 @@
    }
   ],
   "open_questions": [
-   "Rule known from a search summary of the WEC release; the page text didn't load by curl. Read it in Chrome before publishing.",
+   "Statute not read; the WEC release is the source.",
    "Presidential rule not read."
   ]
  },

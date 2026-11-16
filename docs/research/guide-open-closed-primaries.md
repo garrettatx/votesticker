@@ -368,3 +368,23 @@ Counts: closed 4 (OK, OR, PA, WY); open 4 (SC, VT, VA, WI); partial 3 (RI, SD, W
 Tennessee (find an official page for T.C.A. 2-7-115), Pennsylvania (closed-primary source), Wisconsin (read the WEC page in
 Chrome), Utah 2026 party certifications (scanned PDF), West Virginia 2026 party decisions, Oklahoma and Oregon change rules,
 South Dakota deadline, Ohio manual, and presidential rules for 13 states.
+
+## Batch 3 Open Items, Researched (Nov 16, 2026)
+
+Prompt: `primaries-batch3-open-items-prompt.md` (Perplexity Search). Leads read on official pages:
+
+| Item | Finding | Source read |
+|---|---|---|
+| Pennsylvania | "Pennsylvania has a closed primary system"; everyone votes on questions and special elections | DOS Types of Elections |
+| Wisconsin | No party registration; one party's primary only | WEC release, Aug. 2026 primary |
+| Utah | 2026: Democrats open to all registered voters, Republicans members only; affiliated voters locked after April 1; unaffiliated can join at the polls | Lt. Governor 2026 certification (scanned PDF, read in Chrome) |
+| West Virginia | 2026 Republican primary closed to unaffiliated voters, Democratic open | SOS certification release |
+| Oklahoma | No party changes April 1 to August 31 in even years (last day March 31) | State Election Board |
+| Oregon | No party change from the 20th day before the primary (ORS 247.203) | ORS 247 |
+| South Dakota | Registration 15 days before (SDCL 12-4-5) | Statute |
+| Tennessee | Withdrawn 2025 bill (SB 0123); 2023 PC 473 summary supports the member-or-declare rule | Bill page; 2023 abstracts |
+| Presidential | OK, SC, TX, VA read | Election office pages |
+
+**Still open:** Tennessee (state page on no party registration, current code text); Ohio manual (403 to curl); presidential rules
+for OH, OR, PA, RI, SD, TN, UT, WV, WI, WY (Perplexity leads in session aa813b98; read before use). Rhode Island lead: the
+2024 delegate plans describe the old affiliation rule, so don't reuse them.

@@ -29,8 +29,8 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 7a | Batch 2 open items: MA deadline, MS, MD, LA Act 7, 8 presidential rules, day counts | Done Nov 16 (`776fe00`) |
 | 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16 (`6337b71`); cross-check confirmed all four |
 | 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Done Nov 16 |
-| 8a | Batch 3 open items (same method as 7a) | Next |
-| 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | After 8a |
+| 8a | Batch 3 open items (same method as 7a) | Done Nov 16 |
+| 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | Next |
 | 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | After 8a |
 | 10 | Drafts: primary elections guide, open and closed primaries guide (EN, then ES) | Mar to Jun 2027 per plan |
 
@@ -78,7 +78,14 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 - Feeds: the open and closed primaries guide; Texas, Utah, Washington and Vermont show why presidential rules get their
   own column.
 
+### November 16: Pass 8a, Batch 3 Open Items
+
+- Resolved PA, WI, UT (2026 certification), WV (2026 party split), OK and OR change rules, SD deadline; four presidential
+  rules (OK, SC, TX, VA). Details in the research doc. Tennessee stays on hold.
+- Feeds: the open and closed primaries guide; Utah and West Virginia show "each party decides" rows that change by cycle,
+  so the guide needs a checked date per row.
+
 ## Resume Here
 
-Pass 8a: batch 3 open items, listed at the end of the Batch 3 section of the research doc. Tennessee first (no official
-source yet). Then pass 8b (live page accuracy check) and pass 9 (merge).
+Pass 8b: accuracy check of live pages (runoff guide EN and ES, and any primary, party or deadline facts on the state pages)
+against current official sources; Perplexity cross-check. Then pass 9 (merge all 51 rows).
