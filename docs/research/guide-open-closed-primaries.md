@@ -1,4 +1,4 @@
-# Research: Open and Closed Primaries (Batches 1 and 2 of 3)
+# Research: Open and Closed Primaries (All Three Batches)
 
 Pass 6 of the evergreen-guides loop. Batch 1 covers 17 jurisdictions: Alabama through Kansas, with the District of Columbia.
 Batch 2 is Kentucky to North Dakota; batch 3 is the rest. The data file is `docs/research/primaries-states-batch1.json`.
@@ -317,3 +317,54 @@ Every item below was then read on the official page.
 
 **Still open:** presidential rules for Louisiana, Massachusetts, Nebraska and New Jersey (leads: LA closed to No Party
 voters; MA first Tuesday in March; NJ same day as the June primary under 19:23-40). Plus the items listed in each JSON row.
+
+# Batch 3: Ohio to Wyoming (Nov 16, 2026)
+
+16 rows, data in `docs/research/primaries-states-batch3.json`. Pass 8 of the evergreen-guides loop. Prompt:
+`primaries-batch3-prompt.md`.
+
+## Tools
+
+| Tool | Result |
+|---|---|
+| Perplexity, Search mode | All 16 states with official URLs and honest gaps; best again |
+| Gemini Deep Research (fresh chat, Google Search checked) | "Sorry, something went wrong" before a research plan. Third Gemini failure |
+| ChatGPT | Not sent; it declined voting-rule checks twice in pass 7b |
+
+Statutes read with curl; Utah's code pages and voter portal read in Chrome.
+
+## Summary Table
+
+Counts: closed 4 (OK, OR, PA, WY); open 4 (SC, VT, VA, WI); partial 3 (RI, SD, WV); open_record 2 (OH, TX); other 2 (TN on hold, UT); top2 1 (WA).
+
+| State | Type | Unaffiliated voters | Party change | Presidential differs? |
+|---|---|---|---|---|
+| Ohio | open_record | Take any party's ballot; it becomes your affiliation | No filing; challenge rule (3513.19) | Not read |
+| Oklahoma | closed | No for 2026 and 2027 (no party opened) | Lead: not Apr 1 to Aug 31 in even years | Not read |
+| Oregon | closed | Only if a major party opens by rule (90 days ahead) | Not read | Not read |
+| Pennsylvania | closed (unverified) | Not read | May 4 for the May 19, 2026 primary | Not read |
+| Rhode Island | partial | Yes, stay unaffiliated (2024 law) | 30 days | Not read |
+| South Carolina | open | Yes; runoff locked to your primary party | None | Not read |
+| South Dakota | partial | Democratic and Libertarian yes; Republican no | Not read | Not read |
+| Tennessee | hold | Not read | Not read | Not read |
+| Texas | open_record | Yes; affiliated until Dec. 31 | None in advance | Not read |
+| Utah | other | Party decides; unaffiliated can join anytime | Apr. 1 (non-presidential years) | Not read |
+| Vermont | open | Yes; choice private | None | Yes: choice recorded |
+| Virginia | open | Yes (when a primary is used) | None | Not read |
+| Washington | top2 | Same ballot for all | Not needed | Yes: signed party declaration |
+| West Virginia | partial | Only where a party allows | 21 days | Not read |
+| Wisconsin | open (unverified page) | Yes | None | Not read |
+| Wyoming | closed | Declare by the deadline; new registrants exempt | May 13, 2026 (97 days) | Not read |
+
+## Changes Found (2024 to 2026)
+
+1. **Rhode Island:** since June 1, 2024, unaffiliated primary voters stay unaffiliated (P.L. 2024 ch. 322, 323).
+2. **Oklahoma:** no party opened its primary for 2026 and 2027 (State Election Board, Dec. 10, 2025).
+3. **Virginia:** 2026 primaries moved to August 4 (Department of Elections, Feb. 24, 2026).
+4. **Utah:** 20A-9-406 as effective May 6, 2026; parties certify each odd year who may vote.
+
+## For Pass 8a (Batch 3 Open Items)
+
+Tennessee (find an official page for T.C.A. 2-7-115), Pennsylvania (closed-primary source), Wisconsin (read the WEC page in
+Chrome), Utah 2026 party certifications (scanned PDF), West Virginia 2026 party decisions, Oklahoma and Oregon change rules,
+South Dakota deadline, Ohio manual, and presidential rules for 13 states.

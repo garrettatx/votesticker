@@ -27,9 +27,9 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 6 | Primaries research batch 1: AL to KS plus DC (17 rows) | Done Nov 14 (`eb0f6f3`) |
 | 7 | Primaries research batch 2: KY to ND (18 rows) | Done Nov 16 (`a407feb`) |
 | 7a | Batch 2 open items: MA deadline, MS, MD, LA Act 7, 8 presidential rules, day counts | Done Nov 16 (`776fe00`) |
-| 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16; Perplexity cross-check pending |
-| 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Next |
-| 8a | Batch 3 open items (same method as 7a) | After 8 |
+| 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16 (`6337b71`); cross-check confirmed all four |
+| 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Done Nov 16 |
+| 8a | Batch 3 open items (same method as 7a) | Next |
 | 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | After 8a |
 | 9 | Merge all 51 rows, recount types, apply the labeling rule across batches, settle AK (Ballot Measure 2) and DC (Initiative 83), sweep each row's open questions | After 8a |
 | 10 | Drafts: primary elections guide, open and closed primaries guide (EN, then ES) | Mar to Jun 2027 per plan |
@@ -69,9 +69,16 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
   Search); read its answer at the start of pass 8.
 - Feeds: the open and closed primaries guide (`/voting/open-and-closed-primaries/`), "presidential rules differ" rows.
 
+### November 16: Pass 8, Primaries Batch 3
+
+- Cross-check of 7b (Perplexity, Computer mode) confirmed all four; added Acts 2025 No. 386 for Louisiana and the New
+  Jersey first-primary exception as open questions.
+- Batch 3: 16 rows in `docs/research/primaries-states-batch3.json`; summary and open items in the research doc.
+  Perplexity Search was best. Gemini Deep Research failed ("Sorry, something went wrong"). ChatGPT not sent.
+- Feeds: the open and closed primaries guide; Texas, Utah, Washington and Vermont show why presidential rules get their
+  own column.
+
 ## Resume Here
 
-1. Read the Perplexity cross-check: https://www.perplexity.ai/session/dff5d4e4-fb6e-4330-8853-46876e34cba9 . Fix any
-   batch 2 row it disproves (after reading the official source it cites).
-2. Pass 8: batch 3 (OH to WY, 16 rows). Perplexity in Search mode (check the toggle), Gemini Deep Research test,
-   ChatGPT citations-only for comparison; own web search for gaps.
+Pass 8a: batch 3 open items, listed at the end of the Batch 3 section of the research doc. Tennessee first (no official
+source yet). Then pass 8b (live page accuracy check) and pass 9 (merge).
