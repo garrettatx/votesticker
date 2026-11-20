@@ -123,6 +123,12 @@ Each family has its own lead, ribbon, and related-states heading (`vote_meta()` 
 The state finder is a type-ahead box (names or postal codes); the full list of state links below it is
 the no-JavaScript path.
 
+## Work in Progress
+
+Each workstream has a loop file in `docs/LOOP-*.md` with a log and a Resume Here block at the end. Start with the
+loop for the work at hand: evergreen `/voting/` guides in `docs/LOOP-evergreen-guides.md` (primaries research done,
+paused Nov 19, 2026), election-season work in `docs/LOOP-county-and-mail.md`.
+
 ## License
 
 Code: MIT. The ready-made images and the brand mark are not licensed for reuse.

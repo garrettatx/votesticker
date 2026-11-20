@@ -102,10 +102,49 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
   certified. Open questions in `docs/research/primaries-open-questions.md`.
 - Feeds: `/voting/open-and-closed-primaries/` and `/voting/primary-elections/` (pass 10, drafts).
 
+### November 19: Paused
+
+- Loop stopped after pass 9, as planned. Everything is committed; nothing is pushed (8 commits, `a407feb` to `e6ef323`).
+- Paused until Garrett is ready. The list below is the whole handoff.
+
 ## Resume Here
 
-The research passes are done. Pass 10 (drafts) is scheduled for Mar to Jun 2027 in the guides plan; before then:
-1. Recheck Alaska after the 2026 results are certified (24ESEG).
-2. Tennessee: find an official state source (Division of Elections) for the primary rule.
-3. Read the 10 missing presidential rules (OH, OR, PA, RI, SD, TN, UT, WI, WV, WY).
-4. Push: the runoff guide fix (`ca6c077`) is committed but not pushed.
+State on Nov 19, 2026: research passes 1 to 9 are done and committed; none of it is pushed. Pass 10 (drafts) is
+scheduled for Mar to Jun 2027 in the guides plan.
+
+**Before anything else**
+1. **Push** at the next push window. Nine local commits on `main` (`a407feb` to `e6ef323`, plus this handoff). Only `ca6c077` changes a
+   live page (the runoff guide, Louisiana and Mississippi, EN and ES); the others are research files. Run
+   `build/guide_check.py` before pushing.
+
+**Open research (do before pass 10)**
+2. **Alaska:** recheck after the 2026 results are certified (petition 24ESEG, top-four repeal). Unofficial returns showed
+   the repeal failing. The row stays top4 with an open question until certification.
+3. **Tennessee:** find an official state source (Division of Elections or the legislature) for T.C.A. 2-7-115 and for
+   "no party registration". The rule is known only from legislature summaries (2023 PC 473 abstracts, the SB 0123 bill
+   page); the code itself is on a commercial site. Also check the 2025 to 2026 bills not yet read (HB 0405 and others).
+4. **Presidential rules not yet read (10):** OH, OR, PA, RI, SD, TN, UT, WI, WV, WY. Their `presidential` field is null,
+   which means "not read".
+5. **Sweep the 92 open questions** in `docs/research/primaries-open-questions.md`; most are minor (day counts, wording).
+
+**Decision for Garrett**
+6. **DC label:** the row says partial from 2028 (Initiative 83 funded). The 2026 primary was closed. Keep "label by the
+   next primary" or show the 2026 rule.
+
+**Files**
+- Merged data, 51 rows: `docs/research/primaries-states.json` (counts: partial 16, open 11, closed 10, open_record 7,
+  other 4, top2 2, top4 1). Batches 1 to 3 stay as the per-pass record.
+- Findings, tool comparisons, conflicts: `docs/research/guide-open-closed-primaries.md`.
+- Open questions: `docs/research/primaries-open-questions.md`.
+- Prompts reused each pass: `docs/research/primaries-*-prompt.md`.
+- Labeling rule: "Labeling Rule (Decided Nov 14, 2026)" in the research doc; type labels under "Type Labels".
+
+**How to restart**
+- Run `/loop` with: "Work the evergreen-guides loop for votesticker: open docs/LOOP-evergreen-guides.md, work the
+  Resume Here items in order using the Method section, update the log and Resume Here, commit (don't push), stop when
+  the items are done or blocked on a decision for Garrett."
+- Tools: Perplexity "VoteSticker.org Research" in Search mode works best (check the Search/Computer toggle first).
+  ChatGPT "Votesticker" declines voting-rule checks. Gemini had no live search, and Deep Research errored. Fall back
+  to my own WebSearch. No Firecrawl.
+- Scratchpad helpers (`totext.py`, `kw.py`) are gone after a reboot; they are short to rewrite (HTML to text; regex
+  context over a text folder).
