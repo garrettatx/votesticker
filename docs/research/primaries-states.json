@@ -446,7 +446,7 @@
  {
   "abbr": "FL",
   "type": "closed",
-  "checked": "2026-11-14",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Only voters registered with a party can vote in its primary, except that all voters can vote in a race where every candidate is from one party and no one will oppose the winner in November.",
    "es": "Solo los votantes registrados con un partido pueden votar en su primaria, salvo que todos pueden votar en una contienda donde todos los candidatos son del mismo partido y nadie se enfrentará al ganador en noviembre."
@@ -466,8 +466,8 @@
   },
   "by_party": null,
   "presidential": {
-   "en": "Same rule as the regular primary.",
-   "es": "La misma regla que en la primaria regular."
+   "en": "The presidential primary is its own election on the third Tuesday in March. Only party members can vote, with the same party-change deadline as other primaries.",
+   "es": "La primaria presidencial es una elección aparte, el tercer martes de marzo. Solo votan los miembros del partido, con la misma fecha límite para cambiar de partido que en las otras primarias."
   },
   "sources": [
    {
@@ -481,10 +481,13 @@
    {
     "title": "Florida Division of Elections, Closed Primary Elections",
     "url": "https://dos.fl.gov/elections/for-voters/voter-registration/closed-primary-elections/"
+   },
+   {
+    "title": "Fla. Stat. 103.101",
+    "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0103/Sections/0103.101.html"
    }
   ],
   "open_questions": [
-   "The Division of Elections page says the same closed rule and deadline apply to the presidential preference primary; its date (Fla. Stat. 103.101) was not read, so 'presidential' is null for type only.",
    "The Closed Primary page says 'last updated: January 31, 2020'."
   ]
  },
@@ -667,7 +670,7 @@
  {
   "abbr": "IL",
   "type": "open_record",
-  "checked": "2026-11-14",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Any voter can vote in a party primary by stating that party to the election judges, who record it; you get only that party's ballot.",
    "es": "Cualquier votante puede votar en la primaria de un partido si lo dice a los jueces electorales, quienes lo anotan; recibes solo la boleta de ese partido."
@@ -687,8 +690,8 @@
   },
   "by_party": null,
   "presidential": {
-   "en": "Same rule as the regular primary.",
-   "es": "La misma regla que en la primaria regular."
+   "en": "Presidential candidates are on the party ballots at the March primary (third Tuesday in March). You state a party to the election judges, as in any primary.",
+   "es": "Los candidatos presidenciales aparecen en las boletas de los partidos en la primaria de marzo (el tercer martes de marzo). Dices a los jueces electorales qué partido eliges, como en cualquier primaria."
   },
   "sources": [
    {
@@ -702,11 +705,14 @@
    {
     "title": "Illinois Compiled Statutes 10 ILCS 5/7-11",
     "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/001000050K7-11.htm"
+   },
+   {
+    "title": "10 ILCS 5/2A-1.1",
+    "url": "https://www.ilga.gov/documents/legislation/ilcs/documents/001000050K2A-1.1.htm"
    }
   ],
   "open_questions": [
-   "No Illinois State Board of Elections plain-language page was read in this pass.",
-   "Presidential: 7-11 puts presidential candidates on the party's general primary ballot, so null here; confirm the primary date statute (2A-1.1) before publishing."
+   "No Illinois State Board of Elections plain-language page was read in this pass."
   ]
  },
  {
@@ -1068,7 +1074,7 @@
  {
   "abbr": "MI",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Michigan has no party registration. In a state primary you vote in one party's column only, and your choice is private.",
    "es": "Michigan no registra a los votantes por partido. En una primaria estatal votas solo en la columna de un partido, y tu elección es privada."
@@ -1088,8 +1094,8 @@
   },
   "by_party": null,
   "presidential": {
-   "en": "Different. To vote in the presidential primary you choose a party ballot in writing, and the clerk keeps a record of your choice.",
-   "es": "Es distinta. Para votar en la primaria presidencial eliges por escrito la boleta de un partido, y el secretario municipal guarda un registro de tu elección."
+   "en": "The presidential primary is its own election on the fourth Tuesday in February. To vote in it, you choose a party ballot in writing, and the clerk keeps a record of your choice.",
+   "es": "La primaria presidencial es una elección aparte, el cuarto martes de febrero. Para votar en ella, eliges por escrito la boleta de un partido, y el secretario municipal guarda un registro de tu elección."
   },
   "sources": [
    {
@@ -1103,16 +1109,18 @@
    {
     "title": "MCL 168.615c",
     "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-615c"
+   },
+   {
+    "title": "MCL 168.613a",
+    "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-613a"
    }
   ],
-  "open_questions": [
-   "Presidential primary date (2023 PA 2, fourth Tuesday in February) was a ChatGPT lead; MCL 168.613a not read."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "MN",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Minnesota has no party registration. In a state primary you vote for one party's candidates only.",
    "es": "Minnesota no registra a los votantes por partido. En una primaria estatal votas solo por los candidatos de un partido."
@@ -1143,11 +1151,13 @@
    {
     "title": "Minnesota Statutes 207A.12",
     "url": "https://www.revisor.mn.gov/statutes/cite/207A.12"
+   },
+   {
+    "title": "Minn. Stat. 201.091, subd. 4a",
+    "url": "https://www.revisor.mn.gov/statutes/cite/201.091"
    }
   ],
-  "open_questions": [
-   "207A.12 points to 201.091 subd. 4a for who sees the party choice; not read."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "MO",
@@ -1332,7 +1342,7 @@
  {
   "abbr": "ND",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Every voter gets one primary ballot with a section for each party, and voting in more than one party's section rejects the party ballot.",
    "es": "Cada votante recibe una boleta de primaria con una sección por partido, y votar en más de una sección invalida la boleta de partido."
@@ -1363,16 +1373,18 @@
    {
     "title": "North Dakota Secretary of State, release Feb. 22, 2024",
     "url": "https://www.sos.nd.gov/news/political-parties-conducting-presidential-caucusesprimary"
+   },
+   {
+    "title": "North Dakota Secretary of State, Voting in North Dakota",
+    "url": "https://www.sos.nd.gov/elections/voter/voting-north-dakota"
    }
   ],
-  "open_questions": [
-   "'No voter registration' is general knowledge, not read on an official page in this pass. Read the Secretary of State page."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "NE",
   "type": "partial",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Party members vote in their own party's primary. Nonpartisan voters can always ask for any party's U.S. Senate and U.S. House ballot, and each party decides whether to open its other races to them. Legislature races are nonpartisan.",
    "es": "Los miembros de un partido votan en la primaria de su partido. Los votantes sin partido siempre pueden pedir la boleta de cualquier partido para el Senado y la Cámara de Representantes de EE. UU., y cada partido decide si les abre sus otras contiendas. Las contiendas para la Legislatura no son partidistas."
@@ -1424,9 +1436,7 @@
     "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=32-401"
    }
   ],
-  "open_questions": [
-   "Both sections changed by LB 1075 (2026); 32-912 is operative July 18, 2026. Confirm 32-702.01's operative date."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "NH",
@@ -1867,7 +1877,7 @@
  {
   "abbr": "SC",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "South Carolina has no party registration. Any voter can choose one party's primary, and if there's a runoff you can vote only in that same party's runoff.",
    "es": "Carolina del Sur no registra a los votantes por partido. Cualquier votante puede elegir la primaria de un partido, y si hay segunda vuelta solo puedes votar en la de ese mismo partido."
@@ -1905,7 +1915,6 @@
    }
   ],
   "open_questions": [
-   "'No party registration' is from the Perplexity lead and the FAQ's structure; confirm the exact FAQ sentence.",
    "7-9-20 lets party conventions add qualifications if consistent with law."
   ]
  },
@@ -2108,7 +2117,7 @@
  {
   "abbr": "VA",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "When a party nominates by primary, any registered voter can vote, but only for one party's candidates. Parties can also choose other methods, like conventions.",
    "es": "Cuando un partido elige candidatos por primaria, cualquier votante registrado puede votar, pero solo por los candidatos de un partido. Los partidos también pueden elegir otros métodos, como convenciones."
@@ -2143,17 +2152,20 @@
    {
     "title": "Virginia Department of Elections, Jan. 2024 release",
     "url": "https://www.elections.virginia.gov/news-releases/archive/2024/early-voting-for-presidential-primaries-begins-jan-19-1.html"
+   },
+   {
+    "title": "Code of Virginia 24.2-509",
+    "url": "https://law.lis.virginia.gov/vacode/title24.2/chapter5/section24.2-509/"
    }
   ],
   "open_questions": [
-   "2026 primaries moved from June 16 to August 4 (release read); date is not part of the row.",
-   "Party choice of method (24.2-509) not read."
+   "2026 primaries moved from June 16 to August 4 (release read); date is not part of the row."
   ]
  },
  {
   "abbr": "VT",
   "type": "open",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "Vermont has no party registration. You get every major party's ballot and vote only one, and your choice is private.",
    "es": "Vermont no registra a los votantes por partido. Recibes la boleta de cada partido mayoritario y votas solo una, y tu elección es privada."
@@ -2173,8 +2185,8 @@
   },
   "by_party": null,
   "presidential": {
-   "en": "Different. In the presidential primary you publicly take one party's ballot, and your choice is recorded on the checklist.",
-   "es": "Es distinta. En la primaria presidencial pides públicamente la boleta de un partido, y tu elección queda anotada en la lista de votantes."
+   "en": "The presidential primary is its own election on the first Tuesday in March. You publicly take one party's ballot, and your choice is recorded on the checklist.",
+   "es": "La primaria presidencial es una elección aparte, el primer martes de marzo. Pides públicamente la boleta de un partido, y tu elección queda anotada en la lista de votantes."
   },
   "sources": [
    {
@@ -2184,11 +2196,13 @@
    {
     "title": "17 V.S.A. 2704",
     "url": "https://legislature.vermont.gov/statutes/section/17/057/02704"
+   },
+   {
+    "title": "17 V.S.A. 2701",
+    "url": "https://legislature.vermont.gov/statutes/section/17/057/02701"
    }
   ],
-  "open_questions": [
-   "Next presidential primary (lead: March 7, 2028) not read."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "WA",

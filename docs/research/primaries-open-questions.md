@@ -1,6 +1,6 @@
 # Primaries: Open Questions (All 51 Rows, Updated Nov 27, 2026)
 
-Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 85 open.
+Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 76 open.
 
 ## AL
 
@@ -45,7 +45,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## FL
 
-- The Division of Elections page says the same closed rule and deadline apply to the presidential preference primary; its date (Fla. Stat. 103.101) was not read, so 'presidential' is null for type only.
 - The Closed Primary page says 'last updated: January 31, 2020'.
 
 ## GA
@@ -66,7 +65,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## IL
 
 - No Illinois State Board of Elections plain-language page was read in this pass.
-- Presidential: 7-11 puts presidential candidates on the party's general primary ballot, so null here; confirm the primary date statute (2A-1.1) before publishing.
 
 ## IN
 
@@ -102,14 +100,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 - Ranked-choice voting in primaries is outside this row.
 
-## MI
-
-- Presidential primary date (2023 PA 2, fourth Tuesday in February) was a ChatGPT lead; MCL 168.613a not read.
-
-## MN
-
-- 207A.12 points to 201.091 subd. 4a for who sees the party choice; not read.
-
 ## MO
 
 - 'The parties choose their own method' is an inference from the repeal; read a party or SOS page for 2028.
@@ -123,14 +113,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## MT
 
 - An SOS page saying Montana has no party registration not read.
-
-## ND
-
-- 'No voter registration' is general knowledge, not read on an official page in this pass. Read the Secretary of State page.
-
-## NE
-
-- Both sections changed by LB 1075 (2026); 32-912 is operative July 18, 2026. Confirm 32-702.01's operative date.
 
 ## NH
 
@@ -178,7 +160,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## SC
 
-- 'No party registration' is from the Perplexity lead and the FAQ's structure; confirm the exact FAQ sentence.
 - 7-9-20 lets party conventions add qualifications if consistent with law.
 
 ## TN
@@ -200,11 +181,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## VA
 
 - 2026 primaries moved from June 16 to August 4 (release read); date is not part of the row.
-- Party choice of method (24.2-509) not read.
-
-## VT
-
-- Next presidential primary (lead: March 7, 2028) not read.
 
 ## WA
 
