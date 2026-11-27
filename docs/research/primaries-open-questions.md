@@ -1,12 +1,6 @@
-# Primaries: Open Questions (All 51 Rows, Nov 16, 2026)
+# Primaries: Open Questions (All 51 Rows, Updated Nov 27, 2026)
 
-Generated in pass 9 from `primaries-states.json`. Each row's `open_questions` field, in one place.
-
-
-## AK
-
-- Ballot Measure 2 (Nov. 3, 2026) would repeal the top-four primary. Unofficial results as of Nov. 13, 2026: No 141,750 (53.52%), Yes 123,095 (46.48%). Recheck after certification before publishing.
-- Nov 16: 2026 initiative 24ESEG (repeal top-four, restore party primaries) is listed 'Will appear on General Election ballot'; no certified result found. Unofficial Nov 13 results showed it failing. Recheck after state certification.
+Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 90 open.
 
 ## AL
 
@@ -40,9 +34,9 @@ Generated in pass 9 from `primaries-states.json`. Each row's `open_questions` fi
 
 ## DC
 
-- Initiative 83 (2024) adds semi-open primaries for unaffiliated voters, subject to funding. News reports (leads only) say the Council funded them in June 2026 for the 2028 cycle. No DCBOE or D.C. Code page read confirms the start date. This row may change before 2028.
-- Presidential primary rules and the party-run 2024 Republican contest not read.
-- Law 25-295 sec. 3 applies on inclusion in an approved budget, certified by the CFO. The Council says the semi-open half is funded for 2028; the CFO certification and a DCBOE rollout plan were not found. Recheck before 2028; DCBOE regulations may set ballot-choice details.
+- Label decided Nov 27, 2026: partial, by the next primary (June 2028). Funding is in enacted law (L26-0179; L26-0189 Subtitle VII(W) lists Law 25-295 as funded, $910K in FY2028). Not found: the CFO's Section 3 certification notice in the DC Register, or any DCBOE notice or rulemaking on how unaffiliated voters choose a ballot. Check both before the guide publishes and update the polling-place line.
+- Presidential: Law 25-295 lets unaffiliated voters vote for presidential convention delegates (1-1001.09(g)(1A)(B)). DC's presidential primary date and whether it shares the June primary were not read.
+- Perplexity (Nov 27) advised keeping 'closed' until DCBOE guidance or a certification is on record; overruled because the funding is in enacted law and the guide describes the next primary. Recheck if DCBOE signals a delay.
 
 ## DE
 

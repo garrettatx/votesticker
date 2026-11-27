@@ -16,6 +16,11 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 4. **Page link:** every pass ends by naming the page it feeds (new guide or live page to fix) and anything stale found there.
 5. **Errors:** list where the Perplexity answer, NCSL or the EAC disagree with what the official pages say.
 6. **Spanish:** follow `docs/spanish-style.md`. Polling place is "lugar de votación", never "casilla" (decided Oct 31).
+7. **Writing review:** any reader-facing text written or changed (row rules, guide copy, EN and ES) goes to Perplexity in
+   Search mode with the voice from `docs/brand-brief.md` and the Writing section of `docs/editorial-standards.md`. Ask for
+   clarity, flow, help to the reader and AI tells, with exact rewrites. Apply what holds up against the sources.
+8. **Visuals:** for any chart, map or table (new or existing), ask Perplexity (Search mode, never Computer) how to build or
+   improve it on our stack (PHP templates, JSON data, `build/og_guides.mjs`), attaching code or screenshots. Log the answer.
 
 ## Passes
 

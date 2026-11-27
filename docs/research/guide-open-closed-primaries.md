@@ -231,6 +231,10 @@ The label follows what an unaffiliated voter can do **on primary day**, because 
 
 Applies to all three batches. Alaska and DC stay on hold until certification (Ballot Measure 2) and an official DCBOE or D.C. Code page (Initiative 83).
 
+**Update Nov 27, 2026.** Alaska: Ballot Measure 2 (24ESEG) failed in the official results (Division of Elections, Official, Nov. 23, 2026): No 148,104 (53.8%), Yes 127,090. Top-four stays. DC: labeled by the next primary (partial from June 2028). Semi-open primaries are funded in enacted law: the FY2027 Local Budget Act (L26-0179, Henderson amendment, June 23, 2026) and the FY2027 Budget Support Act (L26-0189, Subtitle VII(W), which lists Law 25-295 as funded; CFO fiscal impact statement p. 118: $1,152K over FY2027 to FY2030, $910K in FY2028). The rule text says 2026 was closed. Perplexity advised keeping "closed" until DCBOE guidance; overruled because the guide describes the next primary and the funding is law. Prompt: `primaries-dc-label-prompt.md`.
+
+**Rule for every row (from the DC call):** label by the next scheduled primary once the change is in enacted law and funded; say in the rule text what the last primary did. A change that is only proposed, or enacted but unfunded, doesn't move the label.
+
 # Batch 2: Kentucky to North Dakota (Nov 16, 2026)
 
 18 rows, data in `docs/research/primaries-states-batch2.json`. Pass 7 of the evergreen-guides loop (`docs/LOOP-evergreen-guides.md`).

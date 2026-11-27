@@ -2,7 +2,7 @@
  {
   "abbr": "AK",
   "type": "top4",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
    "en": "All candidates for state and congressional offices are on one primary ballot, every voter can vote for anyone, and the top four go on to the general election.",
    "es": "Todos los candidatos a cargos estatales y del Congreso aparecen en una sola boleta en la primaria, cualquier votante puede votar por quien quiera, y los cuatro con más votos pasan a la elección general."
@@ -35,14 +35,11 @@
     "url": "https://www.elections.alaska.gov/election-information/"
    },
    {
-    "title": "Alaska Division of Elections, 2026 General Election Summary Report, unofficial (Nov. 13, 2026)",
-    "url": "https://www.elections.alaska.gov/enr/26GENR/results/ElectionSummaryReportRPT.pdf"
+    "title": "Alaska Division of Elections, 2026 General Election results (Official, Nov. 23, 2026)",
+    "url": "https://www.elections.alaska.gov/election-results/e/?id=26genr"
    }
   ],
-  "open_questions": [
-   "Ballot Measure 2 (Nov. 3, 2026) would repeal the top-four primary. Unofficial results as of Nov. 13, 2026: No 141,750 (53.52%), Yes 123,095 (46.48%). Recheck after certification before publishing.",
-   "Nov 16: 2026 initiative 24ESEG (repeal top-four, restore party primaries) is listed 'Will appear on General Election ballot'; no certified result found. Unofficial Nov 13 results showed it failing. Recheck after state certification."
-  ]
+  "open_questions": []
  },
  {
   "abbr": "AL",
@@ -330,17 +327,17 @@
  {
   "abbr": "DC",
   "type": "partial",
-  "checked": "2026-11-16",
+  "checked": "2026-11-27",
   "rule": {
-   "en": "Starting with the 2028 primary, voters registered as independents can vote in the party primary of their choice, and party members still vote in their own party's primary. The 2026 primary was closed.",
-   "es": "A partir de la primaria de 2028, los votantes registrados como independientes pueden votar en la primaria del partido que elijan, y los miembros de un partido siguen votando en la de su partido. La primaria de 2026 fue cerrada."
+   "en": "If you aren't registered with a party, you can vote in one party's primary, starting with the June 2028 primary. Party members still vote only in their own party's primary. In 2026, voters with no party couldn't vote in party primaries.",
+   "es": "Si tu registro de votante no tiene partido, podrás votar en la primaria de un partido a partir de la primaria de junio de 2028. Los miembros de un partido siguen votando solo en la primaria de su partido. En 2026, los votantes sin partido no pudieron votar en las primarias de los partidos."
   },
-  "quote": "A qualified elector shall not change the qualified elector's party affiliation after the 21st day preceding an election",
-  "cite": "D.C. Code 1-1001.07(g)(4)",
+  "quote": "A duly registered voter who is not registered as affiliated with any political party shall be permitted to vote in a primary election held by a single political party of that voter's choice",
+  "cite": "D.C. Code 1-1001.09(g)(1A) (D.C. Law 25-295, funded by D.C. Law 26-189); 1-1001.07(g)(4)",
   "unaffiliated": {
-   "v": "no",
-   "en": "Voters not in a party got only the non-primary contests in 2026. First-time DC registrants can pick a party when they register on the same day.",
-   "es": "En 2026, los votantes sin partido solo recibieron las contiendas que no eran de la primaria. Quien se registra por primera vez en DC puede elegir partido al registrarse el mismo día."
+   "v": "yes",
+   "en": "Yes, starting with the June 2028 primary. You pick one party's ballot, and you can ask for that party's ballot by mail. Races for party posts, like national committee seats, aren't on it. The Board of Elections hasn't said yet how you'll choose at your polling place.",
+   "es": "Sí, a partir de la primaria de junio de 2028. Escoges la boleta de un partido y puedes pedir esa boleta por correo. No incluye los cargos internos del partido, como los puestos en el comité nacional. La Junta de Elecciones todavía no ha dicho cómo escogerás en tu lugar de votación."
   },
   "change": {
    "v": "yes",
@@ -373,12 +370,24 @@
    {
     "title": "Council of the District of Columbia, budget second vote release",
     "url": "https://dccouncil.gov/council-approves-budget-on-second-vote-asserting-reserves-are-a-policy-matter/"
+   },
+   {
+    "title": "D.C. Law 26-179, Fiscal Year 2027 Local Budget Act of 2026 (B26-0659), with the Henderson amendment memo of June 23, 2026",
+    "url": "https://lims.dccouncil.gov/Legislation/B26-0659"
+   },
+   {
+    "title": "D.C. Law 26-189, Fiscal Year 2027 Budget Support Act of 2026 (B26-0661)",
+    "url": "https://lims.dccouncil.gov/Legislation/B26-0661"
+   },
+   {
+    "title": "DC CFO, Fiscal Impact Statement, Fiscal Year 2027 Budget Support Act of 2026, Subtitle VII(W), p. 118",
+    "url": "https://app.cfo.dc.gov/services/fiscal_impact/pdf/spring09/FIS%20Fiscal%20Year%202027%20Budget%20Support%20Act%20of%202026.pdf"
    }
   ],
   "open_questions": [
-   "Initiative 83 (2024) adds semi-open primaries for unaffiliated voters, subject to funding. News reports (leads only) say the Council funded them in June 2026 for the 2028 cycle. No DCBOE or D.C. Code page read confirms the start date. This row may change before 2028.",
-   "Presidential primary rules and the party-run 2024 Republican contest not read.",
-   "Law 25-295 sec. 3 applies on inclusion in an approved budget, certified by the CFO. The Council says the semi-open half is funded for 2028; the CFO certification and a DCBOE rollout plan were not found. Recheck before 2028; DCBOE regulations may set ballot-choice details."
+   "Label decided Nov 27, 2026: partial, by the next primary (June 2028). Funding is in enacted law (L26-0179; L26-0189 Subtitle VII(W) lists Law 25-295 as funded, $910K in FY2028). Not found: the CFO's Section 3 certification notice in the DC Register, or any DCBOE notice or rulemaking on how unaffiliated voters choose a ballot. Check both before the guide publishes and update the polling-place line.",
+   "Presidential: Law 25-295 lets unaffiliated voters vote for presidential convention delegates (1-1001.09(g)(1A)(B)). DC's presidential primary date and whether it shares the June primary were not read.",
+   "Perplexity (Nov 27) advised keeping 'closed' until DCBOE guidance or a certification is on record; overruled because the funding is in enacted law and the guide describes the next primary. Recheck if DCBOE signals a delay."
   ]
  },
  {
