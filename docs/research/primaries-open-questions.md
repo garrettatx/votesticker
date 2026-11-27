@@ -1,6 +1,6 @@
 # Primaries: Open Questions (All 51 Rows, Updated Nov 27, 2026)
 
-Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 90 open.
+Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 85 open.
 
 ## AL
 
@@ -162,38 +162,31 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## OH
 
 - 'Ballot choice becomes your affiliation' rests on the SOS Election Official Manual ch. 15 (Perplexity lead, dir2026-15-ch15.pdf); not read.
-- Presidential rule not read.
 
 ## OR
 
 - Whether any party filed a 2026 opening rule not read.
-- Presidential (lead: on the May primary ballot, ORS 254.115) not read.
 
 ## PA
 
 - Statute (25 P.S.) not read; the Department of State page is the source.
-- Presidential rule not read.
 
 ## RI
 
 - 2024 change: P.L. 2024 ch. 322 and 323. Perplexity says regulation 410-RICR-20-00-17 still describes the old rule; don't use it.
-- Presidential rule not read.
+- Presidential: the 2028 date comes from 17-12.1-1 as amended by P.L. 2026, ch. 107 and 108; check the SOS 2028 calendar when it is published.
 
 ## SC
 
 - 'No party registration' is from the Perplexity lead and the FAQ's structure; confirm the exact FAQ sentence.
 - 7-9-20 lets party conventions add qualifications if consistent with law.
 
-## SD
-
-- Presidential rule not read.
-
 ## TN
 
-- HOLD: T.C.A. 2-7-115(b) (party member, or declare allegiance at the polls) known only from a legislature bill page describing existing law. Tennessee's code is on a commercial site; find an SOS page.
-- Presidential (lead: March 5, 2024) not read.
-- 2025 SB 0123 (party declaration before voting in a primary) was withdrawn (bill page read); current law unchanged by it. Other 2025 to 2026 bills (HB 0405 and others) not checked.
-- 2023 Public Chapter 473 summary (read): polling places must post that it is against the law to vote in a party's primary 'without being a bona fide member of or affiliated with that political party, or to declare allegiance to that party without the intent to affiliate.' Supports the rule but is not the code text; still need a state page on 'no party registration' (EAC instructions say so, federal source).
+- Statute text comes from a county election commission page, not the state code site (Tennessee's code is published through a commercial portal). Read T.C.A. 2-7-115 there or on a Division of Elections page before publishing.
+- Party registration bills: a closed-primary bill died in a House subcommittee on April 20, 2026 (news, leads only); the incoming governor is expected to push it in 2027. Recheck after the 2027 session. HB 0405 is not the party registration bill (LegiScan lead); confirm on capitol.tn.gov.
+- Litigation: the League of Women Voters of Tennessee refiled its challenge to the 'bona fide' rule after a 2024 dismissal (leads only). Check the federal docket before publishing.
+- The misdemeanor class (Class C, per the 2023 amendment text and the county page) is not stated in the row; confirm before adding it.
 
 ## TX
 
@@ -202,7 +195,7 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## UT
 
-- Presidential rule not read.
+- Presidential: 20A-9-806 calls the presidential primary a closed primary by party ballot; whether a party admits unaffiliated voters in it (as parties may under 20A-9-406 for the regular primary) was not read. Perplexity (Nov 27) recalls some parties did in 2024; check the party filings before publishing.
 
 ## VA
 
@@ -220,15 +213,14 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## WI
 
 - Statute not read; the WEC release is the source.
-- Presidential rule not read.
 
 ## WV
 
 - SOS releases disagree on whether the Republican committee voted in 2024 or 2025; publish 'for the 2026 primary' only.
 - Party choices can change each cycle; recheck before 2028.
-- Presidential rule not read.
+- Presidential: W. Va. Code chapter 3, article 5 not read (code site blocked the browser); the May ballot comes from 2024 official sample ballots. Read the code before publishing.
 
 ## WY
 
 - W.S. 22-5-214 text and amendment history not read; the deadline is tied to the candidate filing schedule, so 97 days is 2026 only.
-- Presidential (lead: party-run caucus) not read.
+- Presidential: the SOS First Time Voter page dates from the 2016 cycle; recheck before publishing.
