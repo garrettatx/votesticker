@@ -25,9 +25,9 @@ This file holds the pass list, the log, and a Resume Here block at the end. The 
 | 2 to 4 | Runoff guide: state research, draft, three fact checks, visuals spec | Done Nov 9 to 10 |
 | 5 | Runoff guide live in English and Spanish; share cards | Done Nov 10 (`8955355`, `c977022`) |
 | 6 | Primaries research batch 1: AL to KS plus DC (17 rows) | Done Nov 14 (`eb0f6f3`) |
-| 7 | Primaries research batch 2: KY to ND (18 rows) | Done Nov 16 (`a407feb`) |
-| 7a | Batch 2 open items: MA deadline, MS, MD, LA Act 7, 8 presidential rules, day counts | Done Nov 16 (`776fe00`) |
-| 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16 (`6337b71`); cross-check confirmed all four |
+| 7 | Primaries research batch 2: KY to ND (18 rows) | Done Nov 16 (`064df88`) |
+| 7a | Batch 2 open items: MA deadline, MS, MD, LA Act 7, 8 presidential rules, day counts | Done Nov 16 (`f743667`) |
+| 7b | Last batch 2 presidential rules: LA, MA, NE, NJ | Done Nov 16 (`ef2ad58`); cross-check confirmed all four |
 | 8 | Primaries research batch 3: OH to WY (16 rows). Leads from all three tools; test Gemini Deep Research with Google Search checked under Sources | Done Nov 16 |
 | 8a | Batch 3 open items (same method as 7a) | Done Nov 16 |
 | 8b | Accuracy check of live pages: the runoff guide (EN, ES) and any primary, party or deadline facts on the state pages, rechecked against current official sources and cross-checked in Perplexity and ChatGPT; fix what's stale | Done Nov 16 |
@@ -104,7 +104,7 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 
 ### November 19: Paused
 
-- Loop stopped after pass 9, as planned. Everything is committed; nothing is pushed (8 commits, `a407feb` to `e6ef323`).
+- Loop stopped after pass 9, as planned. Everything is committed; nothing is pushed (8 commits, `064df88` to `8157ba3`).
 - Paused until Garrett is ready. The list below is the whole handoff.
 
 ## Resume Here
@@ -113,7 +113,7 @@ State on Nov 19, 2026: research passes 1 to 9 are done and committed; none of it
 scheduled for Mar to Jun 2027 in the guides plan.
 
 **Before anything else**
-1. **Push** at the next push window. Nine local commits on `main` (`a407feb` to `e6ef323`, plus this handoff). Only `ca6c077` changes a
+1. **Push** at the next push window. Nine local commits on `main` (`064df88` to `8157ba3`, plus this handoff). Only `dbfe63b` changes a
    live page (the runoff guide, Louisiana and Mississippi, EN and ES); the others are research files. Run
    `build/guide_check.py` before pushing.
 
