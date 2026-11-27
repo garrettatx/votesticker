@@ -1,10 +1,9 @@
 # Primaries: Open Questions (All 51 Rows, Updated Nov 27, 2026)
 
-Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 76 open.
+Generated from `primaries-states.json`. Each row's `open_questions` field, in one place. 60 open.
 
 ## AL
 
-- Ala. Code 17-13-7 not read on the Code of Alabama site (the tab failed); text comes from the SOS Poll Worker Guide's citation.
 - The SOS register-to-vote page shows an image named 'political party designation on VR app'; the 2026 Voter Guide says Alabama has no party registration law. Check the current registration form.
 
 ## AR
@@ -20,28 +19,17 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## CA
 
 - Party list for the 2028 presidential primary not yet published; recheck the SOS history page.
-- Conditional (same-day) registration under Elections Code 2170 lets a voter re-register with a party late; 2170 was not read in this pass.
 
 ## CO
 
 - Statutes read in the 2024 uncertified printout; 2025 and 2026 amendments not checked.
 - Which minor parties barred unaffiliated voters in 2026: the SOS FAQ says Unity was the only minor party holding a primary that allowed them. It does not name the others.
 
-## CT
-
-- Labeling: unaffiliated voters can join up to the day before, which some sources call partially closed. Kept as closed because the voter must enroll and the SOTS says only members vote.
-- Whether the same enrollment rules apply to the presidential primary was not read in the statute (9-464 sets only the date).
-
 ## DC
 
 - Label decided Nov 27, 2026: partial, by the next primary (June 2028). Funding is in enacted law (L26-0179; L26-0189 Subtitle VII(W) lists Law 25-295 as funded, $910K in FY2028). Not found: the CFO's Section 3 certification notice in the DC Register, or any DCBOE notice or rulemaking on how unaffiliated voters choose a ballot. Check both before the guide publishes and update the polling-place line.
 - Presidential: Law 25-295 lets unaffiliated voters vote for presidential convention delegates (1-1001.09(g)(1A)(B)). DC's presidential primary date and whether it shares the June primary were not read.
 - Perplexity (Nov 27) advised keeping 'closed' until DCBOE guidance or a certification is on record; overruled because the funding is in enacted law and the guide describes the next primary. Recheck if DCBOE signals a delay.
-
-## DE
-
-- The Voter Registration FAQ gives Aug. 22, 2026 for AVR voters to pick a party; the Primary Election page says through Sept. 15, 2026. Same office, two dates.
-- The 2026 AVR exception's statute (a 'recent change in Delaware law') was not read; the Department says 2026 is the last election it applies.
 
 ## FL
 
@@ -50,11 +38,9 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## GA
 
 - O.C.G.A. 21-2-224 and related sections are only on the LexisNexis portal, which failed in earlier passes; not retried.
-- The 2024 presidential date comes from a search result for the SOS 2024 calendar; the PDF returned 403. Read it in Chrome before using the date.
 
 ## IA
 
-- Iowa Secretary of State voter FAQ returned 403; no plain-language office page was read.
 - Whether a party runs a mail-in presidential preference process instead of caucus voting is a party choice; not read.
 
 ## ID
@@ -74,7 +60,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 ## KS
 
 - The parties' January 15, 2026 notices were not read; the Election Standards (Aug. 2025) describe the parties' practice since 2004 (Republican) and 2014 (Democratic).
-- Labeling: 'partial' because unaffiliated voters can join at the polls; editors may prefer 'closed' with a note. Decide one rule for KS, CT and similar states.
 
 ## KY
 
@@ -110,10 +95,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 - Blue Book 2024 to 2028: 'No Mississippian is required to declare a party preference in order to register to vote.'
 - The compilation's revision date was not found; it includes 2017 amendments.
 
-## MT
-
-- An SOS page saying Montana has no party registration not read.
-
 ## NH
 
 - 2026 Laws ch. 44 (HB 481 per Perplexity), eff. Jan. 1, 2028: new switch window; Perplexity says it also moves the state primary to June. Read the chapter law.
@@ -121,9 +102,7 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## NJ
 
-- N.J.S.A. 19:23-45 and P.L. 2023 c.281 not read.
 - N.J.S.A. 19:23-40 not read on the legislature's site; date taken from the Division's 2024 timeline. P.L. 2004 c.136 once set a February presidential primary; the 2024 timeline shows June.
-- Cross-check lead: 19:23-45 exempts new registrants voting in their first primary and voters who have never voted in a primary from the 55-day rule. Read 19:23-45 before publishing.
 
 ## NM
 
@@ -132,7 +111,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## NV
 
-- 293.5832 lists the update methods (online, early voting, election day) and provisional-ballot cases; the methods each clerk offers vary. Read 293.5832(2) before writing the plain rule.
 - Ballot Question 3 (2024): not read on an official results page; leads say it failed.
 - Relabeled closed to partial in pass 9 under the Nov 14 rule: NRS 293.5832 lets registered voters update party affiliation after the close of registration and vote (provisionally if needed). Methods vary by county clerk (paper or online).
 
@@ -169,11 +147,6 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 - Litigation: the League of Women Voters of Tennessee refiled its challenge to the 'bona fide' rule after a 2024 dismissal (leads only). Check the federal docket before publishing.
 - The misdemeanor class (Class C, per the 2023 amendment text and the county page) is not stated in the row; confirm before adding it.
 
-## TX
-
-- Election Code ch. 162 not read on statutes.capitol.texas.gov (fetch failed); the SOS FAQ cites the sections.
-- 'Same affiliation rules' for the presidential primary is an inference from ch. 162; the 2024 page states the date and that both parties held primaries.
-
 ## UT
 
 - Presidential: 20A-9-806 calls the presidential primary a closed primary by party ballot; whether a party admits unaffiliated voters in it (as parties may under 20A-9-406 for the regular primary) was not read. Perplexity (Nov 27) recalls some parties did in 2024; check the party filings before publishing.
@@ -198,5 +171,4 @@ Generated from `primaries-states.json`. Each row's `open_questions` field, in on
 
 ## WY
 
-- W.S. 22-5-214 text and amendment history not read; the deadline is tied to the candidate filing schedule, so 97 days is 2026 only.
 - Presidential: the SOS First Time Voter page dates from the 2016 cycle; recheck before publishing.

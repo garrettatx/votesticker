@@ -112,44 +112,52 @@ Dates outside this loop: Dec 1 review (between-elections mode, 2026 archive labe
 - Loop stopped after pass 9, as planned. Everything is committed; nothing is pushed (8 commits, `064df88` to `8157ba3`).
 - Paused until Garrett is ready. The list below is the whole handoff.
 
+### November 27: Resumed, 39 Items
+
+- Pushed the 9 research commits, rebased onto the daily builds (hashes in this file and `change-log.csv` updated). The
+  runoff guide fix goes live with the next daily build.
+- Alaska: Ballot Measure 2 failed in the official results (Nov. 23): No 148,104 (53.8%). Row stays top4, questions closed.
+- DC: labeled partial from June 2028. Semi-open primaries are funded in enacted law (L26-0179, Henderson amendment;
+  L26-0189 Subtitle VII(W)). Perplexity advised "closed"; overruled, reasons in the research doc. New rule for every row:
+  label by the next primary once a change is enacted and funded.
+- Tennessee: row filled, `open_record`, from a county election commission page quoting T.C.A. 2-7-115 and the SOS
+  presidential page. Bills and the LWV lawsuit are open questions.
+- Presidential rules read for all 10 missing states, plus dates for FL, MI, VT, IL, CT, TX. No row has a null
+  `presidential` now.
+- Open questions 92 to 60: read on official pages for AL, CA, CT, DE, GA, IA, IL, KS (label rule), MI, MN, MT, ND, NE,
+  NJ, NV, SC, TX, VA, VT, WY.
+- Writing: two Perplexity writing reviews (Search mode) on all new reader-facing text; edits applied. Long prompts
+  freeze its input box for about 30 seconds, then send fine.
+- Counts now: partial 16, open 11, closed 10, open_record 8, other 3, top2 2, top4 1.
+- Blocked: Indiana code viewer (no section text), Kentucky statute IDs (116.055 not found), Montana and Iowa pages
+  refuse curl (Chrome works), Georgia executive order is a scanned image, West Virginia code site redirects Chrome.
+
 ## Resume Here
 
-State on Nov 19, 2026: research passes 1 to 9 are done and committed; none of it is pushed. Pass 10 (drafts) is
-scheduled for Mar to Jun 2027 in the guides plan.
+State on Nov 27, 2026: research is complete enough to draft; 60 open questions remain, mostly minor. Everything is
+committed and pushed. Pass 10 (drafts) is scheduled for Mar to Jun 2027 in the guides plan.
 
-**Before anything else**
-1. **Push** at the next push window. Nine local commits on `main` (`064df88` to `8157ba3`, plus this handoff). Only `dbfe63b` changes a
-   live page (the runoff guide, Louisiana and Mississippi, EN and ES); the others are research files. Run
-   `build/guide_check.py` before pushing.
-
-**Open research (do before pass 10)**
-2. **Alaska:** recheck after the 2026 results are certified (petition 24ESEG, top-four repeal). Unofficial returns showed
-   the repeal failing. The row stays top4 with an open question until certification.
-3. **Tennessee:** find an official state source (Division of Elections or the legislature) for T.C.A. 2-7-115 and for
-   "no party registration". The rule is known only from legislature summaries (2023 PC 473 abstracts, the SB 0123 bill
-   page); the code itself is on a commercial site. Also check the 2025 to 2026 bills not yet read (HB 0405 and others).
-4. **Presidential rules not yet read (10):** OH, OR, PA, RI, SD, TN, UT, WI, WV, WY. Their `presidential` field is null,
-   which means "not read".
-5. **Sweep the 92 open questions** in `docs/research/primaries-open-questions.md`; most are minor (day counts, wording).
-
-**Decision for Garrett**
-6. **DC label:** the row says partial from 2028 (Initiative 83 funded). The 2026 primary was closed. Keep "label by the
-   next primary" or show the 2026 rule.
+**Before pass 10**
+1. **DC:** look for the CFO's Section 3 certification in the DC Register and any DCBOE notice on how unaffiliated voters
+   choose a ballot. Update the polling-place line.
+2. **Tennessee:** 2027 session (closed-primary bill expected), the LWV lawsuit docket, and T.C.A. 2-7-115 on the state's
+   code portal.
+3. **Utah presidential:** whether parties admit unaffiliated voters to the presidential primary.
+4. **West Virginia:** read W. Va. Code chapter 3, article 5 when the code site loads.
+5. **Sweep the remaining 60 open questions** in `docs/research/primaries-open-questions.md`. Quick wins left: KY 116.055
+   (find the statute ID from the chapter page), IN 3-10-1-6, OH SOS manual ch. 15, NY 2024 date act, LA R.S. 18:410.3.
 
 **Files**
-- Merged data, 51 rows: `docs/research/primaries-states.json` (counts: partial 16, open 11, closed 10, open_record 7,
-  other 4, top2 2, top4 1). Batches 1 to 3 stay as the per-pass record.
-- Findings, tool comparisons, conflicts: `docs/research/guide-open-closed-primaries.md`.
-- Open questions: `docs/research/primaries-open-questions.md`.
-- Prompts reused each pass: `docs/research/primaries-*-prompt.md`.
-- Labeling rule: "Labeling Rule (Decided Nov 14, 2026)" in the research doc; type labels under "Type Labels".
+- Merged data, 51 rows: `docs/research/primaries-states.json`. Open questions: `docs/research/primaries-open-questions.md`
+  (regenerated from the JSON; edit the JSON).
+- Findings and decisions: `docs/research/guide-open-closed-primaries.md` (Labeling Rule, plus the Nov 27 update).
+- Prompts: `docs/research/primaries-*-prompt.md`.
 
 **How to restart**
 - Run `/loop` with: "Work the evergreen-guides loop for votesticker: open docs/LOOP-evergreen-guides.md, work the
   Resume Here items in order using the Method section, update the log and Resume Here, commit (don't push), stop when
   the items are done or blocked on a decision for Garrett."
-- Tools: Perplexity "VoteSticker.org Research" in Search mode works best (check the Search/Computer toggle first).
-  ChatGPT "Votesticker" declines voting-rule checks. Gemini had no live search, and Deep Research errored. Fall back
-  to my own WebSearch. No Firecrawl.
-- Scratchpad helpers (`totext.py`, `kw.py`) are gone after a reboot; they are short to rewrite (HTML to text; regex
-  context over a text folder).
+- Perplexity "VoteSticker.org Research": switch Computer to Search before every new session; follow-ups keep Search.
+  Official code sites that block curl usually open in Chrome. No Firecrawl.
+- Scratchpad helpers (`totext.py`, `kw.py`, `rows.py`) are gone after a reboot; `rows.py` applies a JSON patch to rows
+  and regenerates the open-questions file.
