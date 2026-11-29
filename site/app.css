@@ -995,7 +995,7 @@ button.link-quiet:hover { text-decoration: underline; }
 .top .byline { margin: var(--s4) 0 0; max-width: 38rem; font-size: var(--fs-sm); color: var(--band-text); }
 .top .byline a { color: var(--cream); text-decoration-color: rgba(251, 246, 232, 0.55); }
 .gguide { --g-tint: rgba(20, 41, 94, 0.1); --g-hatch: repeating-linear-gradient(45deg, var(--ink) 0 1.5px, transparent 1.5px 6px); }
-.gkey { max-width: 46rem; margin: var(--s6) 0 0; padding: var(--s5); background: var(--panel); border: 1px solid var(--line); border-left: 6px solid var(--gold); border-radius: var(--radius-lg); }
+.gkey { max-width: 46rem; margin: var(--s6) 0 0; padding: var(--s5); background: var(--cream); border: 2px solid var(--gold); border-radius: var(--radius-lg); }
 .gkey__h { margin: 0 0 var(--s3); font-size: var(--fs-lg); }
 .gkey ul { margin: 0; padding-left: 1.2rem; }
 .gkey li { margin: 0 0 var(--s2); }
