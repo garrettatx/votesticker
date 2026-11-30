@@ -145,4 +145,4 @@ Some sites blocked extraction or returned inaccessible documents. Unconfirmed le
 
 For publication, use jurisdiction + election/year + delivery method + wording + supply qualification for every factual availability claim. Link official art as reference unless separate reuse permission supports republishing it.
 
-Companion structured file: `data/early-sticker-research-2026-10-23.json`. Earlier timing research: `docs/early-voting-research-2026-10-23.md`. Source of observed query counts: `docs/search-console-priorities-20261023.html` (existing local report; no fresh GSC export retrieved for this task).
+Earlier timing research: `docs/early-voting-research-2026-10-23.md`. Source of observed query counts: `docs/search-console-priorities-20261023.html` (existing local report; no fresh GSC export retrieved for this task).
